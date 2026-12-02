@@ -1,0 +1,21 @@
+{
+  "source_archive": "analysis_metrics_only.zip",
+  "source_predictions": "03_final_test/full_new_test/new_70_15_15_selected/test_predictions.csv",
+  "whole_test_rows": 458,
+  "included_reference_based_candidates": 40,
+  "directions": {
+    "pandan->virac": 20,
+    "virac->pandan": 20
+  },
+  "category_counts": {
+    "Other": 39,
+    "Morphological or prefix error": 1
+  },
+  "evidence_strength_counts": {
+    "High": 33,
+    "Medium": 7
+  },
+  "evidence_method": "purposefully selected from 458 held-out predicted translations based on obvious missing concepts, additions, repetitions, and lexical contradictions, using aligned English only as supplementary evidence. Does not establish a general error rate.",
+  "speaker_verified": false,
+  "warning": "Labels provisional; translated-language grammatical acceptability, lexical equivalence, and code-switch acceptability have not been independently established. Do not claim speaker verification or automatic semantic validation."
+}

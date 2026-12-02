@@ -1,0 +1,31 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+# Credentials and local generated records
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.sqlite
+*.sqlite3
+*.db
+results/live_evidence/
+# Local adapter weights: distribute as a release asset only
+models/best_adapter/
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+# Local caches and runs
+.cache/
+runs/
+
+data/reproduced_split/
+data/source/reviewed_standardized_replayed.csv
+*.zip
+docs/private/

@@ -1,0 +1,101 @@
+﻿Dialect,Candidate forms,Reviewer decision,Reviewer notes,Status,Reason,Replacements
+Virac,dae|dai,dai,"dai means wala in tagalog, but depends on context of sentence, can means no or don’t.",REVIEW_REQUIRED,Short token: high false-positive risk,0
+Virac,kong|kung,kong,ko means I when used in a sentences,REVIEW_REQUIRED,Potential meaning/context difference or short function word,0
+Virac,permi|pirmi,pirmi,,APPLIED_TO_TRAIN,"Approved spelling variant, single-token replacement",0
+Virac,so|su,su,"this is means 'the' in some sentences, like 'the food' -> su pagkaon, and 'the eating' -> and pagkaon. changes the context",REVIEW_REQUIRED,Potential meaning/context difference or short function word,0
+Virac,semana|simana,semana,,APPLIED_TO_TRAIN,"Approved spelling variant, single-token replacement",0
+Virac,kaso|kasu,kaso,,REVIEW_REQUIRED,Potential meaning/context difference or short function word,0
+Virac,kaipohan|kaipuhan,kaipuhan,,APPLIED_TO_TRAIN,"Approved spelling variant, single-token replacement",7
+Virac,ga trabaho|gatrabaho,gatrabaho,,REVIEW_REQUIRED,Multiword/spacing rule requires contextual review,0
+Virac,abot|about,about,,REVIEW_REQUIRED,Potential meaning/context difference or short function word,0
+Virac,nag bakal|nagbakal,nagbakal,,REVIEW_REQUIRED,Multiword/spacing rule requires contextual review,0
+Virac,me|mi,mi,,REVIEW_REQUIRED,Potential meaning/context difference or short function word,0
+Virac,ga bakal|gabakal,gabakal,,REVIEW_REQUIRED,Multiword/spacing rule requires contextual review,0
+Virac,poon|pu-on|puon,poon,,APPLIED_TO_TRAIN,"Approved spelling variant, single-token replacement",2
+Virac,honasan|hunasan,honasan,,APPLIED_TO_TRAIN,"Approved spelling variant, single-token replacement",0
+Virac,mag kaon|magkaon,magkaon,,REVIEW_REQUIRED,Potential meaning/context difference or short function word,0
+Virac,ba sa|basa,basa,,REVIEW_REQUIRED,Potential meaning/context difference or short function word,0
+Virac,ga tunong|gatunong,gatunong,"means stopping, tunong means stop, it depends on whether 'ga,nag,mag' starts the word",REVIEW_REQUIRED,Multiword/spacing rule requires contextual review,0
+Virac,gaano|gano,gaano,,REVIEW_REQUIRED,Potential meaning/context difference or short function word,0
+Virac,mo|mu,mo,,REVIEW_REQUIRED,Potential meaning/context difference or short function word,0
+Virac,sa arin|saarin,saarin,,REVIEW_REQUIRED,Potential meaning/context difference or short function word,0
+Virac,ka ba|kaba,ka ba,"kaba' is nervous, while 'ka ba' equivalent of 'do you', 'ka' is the 'you'",REVIEW_REQUIRED,Potential meaning/context difference or short function word,0
+Virac,abaca|abaka,abaca,,APPLIED_TO_TRAIN,"Approved spelling variant, single-token replacement",0
+Virac,akong|akung,akong,,APPLIED_TO_TRAIN,"Approved spelling variant, single-token replacement",0
+Virac,na sa|nasa,nasa,,REVIEW_REQUIRED,Potential meaning/context difference or short function word,0
+Virac,dakol|dakul,dakol,,APPLIED_TO_TRAIN,"Approved spelling variant, single-token replacement",0
+Virac,naka aging|nakaaging,nakaaging,,REVIEW_REQUIRED,Multiword/spacing rule requires contextual review,0
+Virac,paka tapos|pakatapos,pakatapos,,REVIEW_REQUIRED,Multiword/spacing rule requires contextual review,0
+Virac,tolong|tulong,tolong,,REVIEW_REQUIRED,Potential meaning/context difference or short function word,0
+Virac,mag bakal|magbakal,magbakal,,REVIEW_REQUIRED,Multiword/spacing rule requires contextual review,0
+Virac,ma punta|mapunta,mapunta,,REVIEW_REQUIRED,Multiword/spacing rule requires contextual review,0
+Virac,mag dala|magdala,magdala,,REVIEW_REQUIRED,Multiword/spacing rule requires contextual review,0
+Virac,ya gibo|yagibo,yagibo,,REVIEW_REQUIRED,Multiword/spacing rule requires contextual review,0
+Virac,daeng|daing,daing,,REVIEW_REQUIRED,Potential meaning/context difference or short function word,0
+Virac,ga gamit|gagamit,gagamit,,REVIEW_REQUIRED,Potential meaning/context difference or short function word,0
+Virac,ka na|kana,kana,,REVIEW_REQUIRED,Potential meaning/context difference or short function word,0
+Virac,maabot|maboot,maabot,,REVIEW_REQUIRED,Potential meaning/context difference or short function word,0
+Virac,saod|saud,saod,,REVIEW_REQUIRED,Potential meaning/context difference or short function word,0
+Virac,taas|tas,taas,,REVIEW_REQUIRED,Potential meaning/context difference or short function word,0
+Virac,ga kulog|gakulog,gakulog,,REVIEW_REQUIRED,Multiword/spacing rule requires contextual review,0
+Virac,ga lakaw|galakaw,galakaw,,REVIEW_REQUIRED,Multiword/spacing rule requires contextual review,0
+Virac,ma bakal|mabakal,mabakal,,REVIEW_REQUIRED,Multiword/spacing rule requires contextual review,0
+Virac,maayad|mayad,mayad,,REVIEW_REQUIRED,Potential meaning/context difference or short function word,0
+Virac,mag halat|maghalat,maghalat,,REVIEW_REQUIRED,Multiword/spacing rule requires contextual review,0
+Virac,mag trabaho|magtrabaho,magtrabaho,,REVIEW_REQUIRED,Multiword/spacing rule requires contextual review,0
+Virac,na dali|nadali,nadali,,REVIEW_REQUIRED,Multiword/spacing rule requires contextual review,0
+Virac,niita|nita,nita,,REVIEW_REQUIRED,Potential meaning/context difference or short function word,0
+Virac,tractor|traktor,tractor,,APPLIED_TO_TRAIN,"Approved spelling variant, single-token replacement",0
+Virac,aban aban|abanaban,abanaban,,REVIEW_REQUIRED,Multiword/spacing rule requires contextual review,0
+Virac,anti rabies|anti-rabies,anti-rabies,,REVIEW_REQUIRED,Multiword/spacing rule requires contextual review,0
+Virac,boto|buto,buto,,REVIEW_REQUIRED,Potential meaning/context difference or short function word,0
+Pandan,kong|kung,kong,,REVIEW_REQUIRED,Potential meaning/context difference or short function word,0
+Pandan,na to|nato,nato,,REVIEW_REQUIRED,Potential meaning/context difference or short function word,0
+Pandan,o|u,o,,REVIEW_REQUIRED,Potential meaning/context difference or short function word,0
+Pandan,sa among|saamong,saamong,,REVIEW_REQUIRED,Potential meaning/context difference or short function word,0
+Pandan,grabeng|grabing,grabing,,APPLIED_TO_TRAIN,"Approved spelling variant, single-token replacement",1
+Pandan,lobi|lubi,lobi,,REVIEW_REQUIRED,Potential meaning/context difference or short function word,0
+Pandan,don|doon|dun,dun,,REVIEW_REQUIRED,Potential meaning/context difference or short function word,0
+Pandan,kaipohan|kaipuhan,kaipuhan,,APPLIED_TO_TRAIN,"Approved spelling variant, single-token replacement",0
+Pandan,saano|sano,sano,,REVIEW_REQUIRED,Potential meaning/context difference or short function word,0
+Pandan,permi|pirmi,pirmi,,APPLIED_TO_TRAIN,"Approved spelling variant, single-token replacement",0
+Pandan,abaca|abaka,abaca,,APPLIED_TO_TRAIN,"Approved spelling variant, single-token replacement",0
+Pandan,na kita|nakita,nakita,,REVIEW_REQUIRED,Potential meaning/context difference or short function word,0
+Pandan,plastic|plastik,plastic,,APPLIED_TO_TRAIN,"Approved spelling variant, single-token replacement",1
+Pandan,poso|puso,poso,,REVIEW_REQUIRED,Potential meaning/context difference or short function word,0
+Pandan,yon|yun,yun,,REVIEW_REQUIRED,Potential meaning/context difference or short function word,0
+Pandan,paka tapos|pakatapos,pakatapos,,REVIEW_REQUIRED,Multiword/spacing rule requires contextual review,0
+Pandan,sa akong|saakong,saakong,,REVIEW_REQUIRED,Potential meaning/context difference or short function word,0
+Pandan,mag kaon|magkaon,magkaon,,REVIEW_REQUIRED,Potential meaning/context difference or short function word,0
+Pandan,late|lati,lati,,REVIEW_REQUIRED,Potential meaning/context difference or short function word,0
+Pandan,sa amo|saamo,saamo,,REVIEW_REQUIRED,Potential meaning/context difference or short function word,0
+Pandan,saako|sako,saako,,REVIEW_REQUIRED,Potential meaning/context difference or short function word,0
+Pandan,ta ka|taka,taka,,REVIEW_REQUIRED,Multiword/spacing rule requires contextual review,0
+Pandan,babaye|babayi,babayi,,APPLIED_TO_TRAIN,"Approved spelling variant, single-token replacement",0
+Pandan,anoha|anuha,anoha,,APPLIED_TO_TRAIN,"Approved spelling variant, single-token replacement",1
+Pandan,buko ng|bukong,bukong,,REVIEW_REQUIRED,Potential meaning/context difference or short function word,0
+Pandan,iga gibo|igagibo,igagibo,,REVIEW_REQUIRED,Multiword/spacing rule requires contextual review,0
+Pandan,na kuha|nakuha,nakuha,,REVIEW_REQUIRED,Multiword/spacing rule requires contextual review,0
+Pandan,sa aga|saaga,saaga,,REVIEW_REQUIRED,Potential meaning/context difference or short function word,0
+Pandan,taas|tas,tas,,REVIEW_REQUIRED,Potential meaning/context difference or short function word,0
+Pandan,grabe|grabi,grabi,,APPLIED_TO_TRAIN,"Approved spelling variant, single-token replacement",0
+Pandan,iga gamit|igagamit,igagamit,,REVIEW_REQUIRED,Potential meaning/context difference or short function word,0
+Pandan,ma barik|mabarik,mabarik,,REVIEW_REQUIRED,Multiword/spacing rule requires contextual review,0
+Pandan,maggibo|magibo,magibo,,APPLIED_TO_TRAIN,"Approved spelling variant, single-token replacement",0
+Pandan,na wara|nawara,nawara,,REVIEW_REQUIRED,Multiword/spacing rule requires contextual review,0
+Pandan,nag baba|nagbaba,nagbaba,,REVIEW_REQUIRED,Multiword/spacing rule requires contextual review,0
+Pandan,pag gibo|paggibo,paggibo,,REVIEW_REQUIRED,Multiword/spacing rule requires contextual review,0
+Pandan,sa kila|sakila,sakila,,REVIEW_REQUIRED,Potential meaning/context difference or short function word,0
+Pandan,aayuson|ayuson,TIE/NO EVIDENCE,"ayuson means fix, aayuson means will fix",REVIEW_REQUIRED,Decision is not one of the candidate forms,0
+Pandan,ga istar|gaistar,gaistar,,REVIEW_REQUIRED,Multiword/spacing rule requires contextual review,0
+Pandan,iitaas|itaas,itaas,,REVIEW_REQUIRED,Potential meaning/context difference or short function word,0
+Pandan,kompara|kumpara,kumpara,,APPLIED_TO_TRAIN,"Approved spelling variant, single-token replacement",0
+Pandan,maabot|mabuot,maabot,,REVIEW_REQUIRED,Potential meaning/context difference or short function word,0
+Pandan,mag hari|maghari,maghari,,REVIEW_REQUIRED,Multiword/spacing rule requires contextual review,0
+Pandan,na dagos|nadagos,nadagos,,REVIEW_REQUIRED,Multiword/spacing rule requires contextual review,0
+Pandan,nagamit|naggamit,nagamit,,REVIEW_REQUIRED,Potential meaning/context difference or short function word,0
+Pandan,pag adar|pag-adar,pag-adar,,REVIEW_REQUIRED,Multiword/spacing rule requires contextual review,0
+Pandan,pag uma|pag-uma,pag-uma,,REVIEW_REQUIRED,Multiword/spacing rule requires contextual review,0
+Pandan,pakaonon|pakaunon,pakaunon,,APPLIED_TO_TRAIN,"Approved spelling variant, single-token replacement",0
+Pandan,panghaponan|panghapunan,panghapunan,,APPLIED_TO_TRAIN,"Approved spelling variant, single-token replacement",0
+Pandan,poti|puti,puti,,REVIEW_REQUIRED,Potential meaning/context difference or short function word,0

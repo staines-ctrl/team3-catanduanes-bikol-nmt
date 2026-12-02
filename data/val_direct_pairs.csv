@@ -1,0 +1,461 @@
+﻿ID,src_lang,tgt_lang,src,tgt
+S01-012,virac,pandan,tapos mabakal ako ning one fourth,Di mabakar sana ako ning 1/4 kilo.
+S01-012,pandan,virac,Di mabakar sana ako ning 1/4 kilo.,tapos mabakal ako ning one fourth
+S01-013,virac,pandan,igwa kamong bawang?,Ikan ka bawang?
+S01-013,pandan,virac,Ikan ka bawang?,igwa kamong bawang?
+S01-014,virac,pandan,dai kami ning bawang ngunyan,Mai kitang bawang ninto.
+S01-014,pandan,virac,Mai kitang bawang ninto.,dai kami ning bawang ngunyan
+S01-015,virac,pandan,Ang bawang maabot saagang aga,Maabot yu bawang saagang aga.
+S01-015,pandan,virac,Maabot yu bawang saagang aga.,Ang bawang maabot saagang aga
+S01-066,virac,pandan,Naringwan ko idala su lista,Nalimtan ko darhon yung listahan.
+S01-066,pandan,virac,Nalimtan ko darhon yung listahan.,Naringwan ko idala su lista
+S01-067,virac,pandan,ano pa ba ang kaipohan tang bakalon?,Ano pa yung mga kaipuhan tang bakaron?
+S01-067,pandan,virac,Ano pa yung mga kaipuhan tang bakaron?,ano pa ba ang kaipohan tang bakalon?
+S01-068,virac,pandan,"Kaipo ta man siyempre ning bagas, tinapay, asukar, buda mantika","Kaipuhan pa nato ning bagas, tinapay, asukar, buda lana."
+S01-068,pandan,virac,"Kaipuhan pa nato ning bagas, tinapay, asukar, buda lana.","Kaipo ta man siyempre ning bagas, tinapay, asukar, buda mantika"
+S01-069,virac,pandan,Sain ako makabal bagas?,Siin ako pwede magbakar ning bagas?
+S01-069,pandan,virac,Siin ako pwede magbakar ning bagas?,Sain ako makabal bagas?
+S01-070,virac,pandan,nasa kataning ning fish section ang tindahan ning bagas,Kataning ning gatinda ning mga isda yu tindahan ning bagas.
+S01-070,pandan,virac,Kataning ning gatinda ning mga isda yu tindahan ning bagas.,nasa kataning ning fish section ang tindahan ning bagas
+S02-076,virac,pandan,"baging gaiba ang ihip ning hangin, baad magulan","Nagbago yu hangin, baga mauran."
+S02-076,pandan,virac,"Nagbago yu hangin, baga mauran.","baging gaiba ang ihip ning hangin, baad magulan"
+S02-077,virac,pandan,Pwede mo bang i-maniobra ang bangka,Kaya mo mag maneho ning bangka
+S02-077,pandan,virac,Kaya mo mag maneho ning bangka,Pwede mo bang i-maniobra ang bangka
+S02-078,virac,pandan,Ako maniobra habang ika gaayos ning lubid.,Ako yu mamaniobra habang ikaw ayuson mo yu pisi.
+S02-078,pandan,virac,Ako yu mamaniobra habang ikaw ayuson mo yu pisi.,Ako maniobra habang ika gaayos ning lubid.
+S02-079,virac,pandan,Nagabot kami sa baybayon bago magtaas ang aldaw.,Nakaabot kami sa baybayon bago magluwas ang ardaw.
+S02-079,pandan,virac,Nakaabot kami sa baybayon bago magluwas ang ardaw.,Nagabot kami sa baybayon bago magtaas ang aldaw.
+S02-080,virac,pandan,Ang mga aki nagdalagan papunta sa beach para itagbo kami,Yu mga bata nagbuag sa dagat ninyo matanaw kami.
+S02-080,pandan,virac,Yu mga bata nagbuag sa dagat ninyo matanaw kami.,Ang mga aki nagdalagan papunta sa beach para itagbo kami
+S02-091,virac,pandan,Pwede taka ba ibahan?,Pwede ako mag-iba saimo?
+S02-091,pandan,virac,Pwede ako mag-iba saimo?,Pwede taka ba ibahan?
+S02-092,virac,pandan,"Pwede ka magpunta, pero kaipohan mo magtuwang","Pwede ka magpunta, pero kaipuhan mo magtabang."
+S02-092,pandan,virac,"Pwede ka magpunta, pero kaipuhan mo magtabang.","Pwede ka magpunta, pero kaipohan mo magtuwang"
+S02-093,virac,pandan,"Magdala ka ning jacket, ta pano ang hangin nagiging maripot pag banggi",Magdara kang jacket ta malipot yung hangin pag gabi
+S02-093,pandan,virac,Magdara kang jacket ta malipot yung hangin pag gabi,"Magdala ka ning jacket, ta pano ang hangin nagiging maripot pag banggi"
+S02-094,virac,pandan,Dai ringwan magdala ning sadiling kaunon,Mai paglimutan na magdara ning sadili mong pagkaon.
+S02-094,pandan,virac,Mai paglimutan na magdara ning sadili mong pagkaon.,Dai ringwan magdala ning sadiling kaunon
+S02-095,virac,pandan,"Madala ako maluto, badi, buda mainit na kape.","Darahon ko yu bagas, dugang na isda, buda mainit na kape."
+S02-095,pandan,virac,"Darahon ko yu bagas, dugang na isda, buda mainit na kape.","Madala ako maluto, badi, buda mainit na kape."
+S03-046,virac,pandan,Awat na oras an ning paghalat ning alanihan,Huray na panahon yang huhuraton bago makaani.
+S03-046,pandan,virac,Huray na panahon yang huhuraton bago makaani.,Awat na oras an ning paghalat ning alanihan
+S03-047,virac,pandan,ano ang gigibohon mo habang gahalat?,Anong gigibuhon mo habang gahurat?
+S03-047,pandan,virac,Anong gigibuhon mo habang gahurat?,ano ang gigibohon mo habang gahalat?
+S03-048,virac,pandan,Matanom kita ning gulay sa ngunyan.,Matinaman nguna kita ning mga gulay.
+S03-048,pandan,virac,Matinaman nguna kita ning mga gulay.,Matanom kita ning gulay sa ngunyan.
+S03-049,virac,pandan,Anong gulay ang yatanom nimo?,Anong mga gulay yu imong pigatinaman?
+S03-049,pandan,virac,Anong mga gulay yu imong pigatinaman?,Anong gulay ang yatanom nimo?
+S03-050,virac,pandan,"Gatanom kami ning talong, kalabasa, buda tawge","Nagtinaman kami ning tarong, karbasa, buda baratong."
+S03-050,pandan,virac,"Nagtinaman kami ning tarong, karbasa, buda baratong.","Gatanom kami ning talong, kalabasa, buda tawge"
+S03-082,virac,pandan,Sisay ang ma ataman ning palayan pag gurang ka na?,Sino yu maalaga ning imong lati pag naggurang ka na?
+S03-082,pandan,virac,Sino yu maalaga ning imong lati pag naggurang ka na?,Sisay ang ma ataman ning palayan pag gurang ka na?
+S03-084,virac,pandan,Ang mga aki habo na mag uma ngunyan,Yang mga dwaging bata ninto dili na maglati.
+S03-084,pandan,virac,Yang mga dwaging bata ninto dili na maglati.,Ang mga aki habo na mag uma ngunyan
+S03-085,virac,pandan,ang isi ninda ang pagsasaka para sana sa mga pobre,Huna nila sa pobre sana ang pag uma
+S03-085,pandan,virac,Huna nila sa pobre sana ang pag uma,ang isi ninda ang pagsasaka para sana sa mga pobre
+S03-091,virac,pandan,Gapuon ako mag trabaho ning alas singko ning aga.,Gatrabaho na ako ning alas singko ning aga.
+S03-091,pandan,virac,Gatrabaho na ako ning alas singko ning aga.,Gapuon ako mag trabaho ning alas singko ning aga.
+S03-092,virac,pandan,mapahingalo kita ning hapon ta ang aldaw mainit,Gapahingaro kami pag udto pag grabing init yang panahon.
+S03-092,pandan,virac,Gapahingaro kami pag udto pag grabing init yang panahon.,mapahingalo kita ning hapon ta ang aldaw mainit
+S03-094,virac,pandan,ga dara ka ba ning lunch sa field?,Nagdara ka ning pangudtuhan sa uma?
+S03-094,pandan,virac,Nagdara ka ning pangudtuhan sa uma?,ga dara ka ba ning lunch sa field?
+S03-095,virac,pandan,Ang agom ko gadala ning pangudtohan sa uma kada aldaw.,Gadara yu akong asawa ning pangudtuhan sa uma urardaw.
+S03-095,pandan,virac,Gadara yu akong asawa ning pangudtuhan sa uma urardaw.,Ang agom ko gadala ning pangudtohan sa uma kada aldaw.
+S03-096,virac,pandan,sabay kami nagkaon sa ilalom ning puno ning mangga,Sabay kaming gakaon sa baba ning puno ning manga
+S03-096,pandan,virac,Sabay kaming gakaon sa baba ning puno ning manga,sabay kami nagkaon sa ilalom ning puno ning mangga
+S03-097,virac,pandan,mas masilam ang pagkaon sa farm,Masiram ang pagkaon pirmi na hari sa uma
+S03-097,pandan,virac,Masiram ang pagkaon pirmi na hari sa uma,mas masilam ang pagkaon sa farm
+S03-098,virac,pandan,tutuwangan mo ba ako sa harvest next week?,Tabangan mo ako mag-ani sa masunod na semana?
+S03-098,pandan,virac,Tabangan mo ako mag-ani sa masunod na semana?,tutuwangan mo ba ako sa harvest next week?
+S03-099,virac,pandan,"Siyempre, agap ako maabot","Siyempre iso, agap ako mapunta.."
+S03-099,pandan,virac,"Siyempre iso, agap ako mapunta..","Siyempre, agap ako maabot"
+S03-100,virac,pandan,Maluto akong ning dakol na pangudtohan para sa gabos na nagtuwang,Maluto ako ning grabing pagkaon sq gabos na nagtabang
+S03-100,pandan,virac,Maluto ako ning grabing pagkaon sq gabos na nagtabang,Maluto akong ning dakol na pangudtohan para sa gabos na nagtuwang
+S04-031,virac,pandan,Yang samhod nasa likod ning purtahan ning kusina.,Yu sighid asa tinahan ning purtahan sa kusina.
+S04-031,pandan,virac,Yu sighid asa tinahan ning purtahan sa kusina.,Yang samhod nasa likod ning purtahan ning kusina.
+S04-032,virac,pandan,Igwa ka ning sadili mong kwarto?,Ikan ka sadili mong kwarto
+S04-032,pandan,virac,Ikan ka sadili mong kwarto,Igwa ka ning sadili mong kwarto?
+S04-034,virac,pandan,Gatalam siya habang gakatulog,Gamungaw-mungaw siya.
+S04-034,pandan,virac,Gamungaw-mungaw siya.,Gatalam siya habang gakatulog
+S04-035,virac,pandan,"minsan, dai niya ako yapakatulog","Minsan, mai niya ako pigapakaturog."
+S04-035,pandan,virac,"Minsan, mai niya ako pigapakaturog.","minsan, dai niya ako yapakatulog"
+S04-061,virac,pandan,gabos na pinsan buda tito ko ay anduman,gabos na pinsan ko tas tito ko adun
+S04-061,pandan,virac,gabos na pinsan ko tas tito ko adun,gabos na pinsan buda tito ko ay anduman
+S04-062,virac,pandan,Pilang pinsan ang igwa ka,Pila yu pinsan mo?
+S04-062,pandan,virac,Pila yu pinsan mo?,Pilang pinsan ang igwa ka
+S04-063,virac,pandan,Igwa akong mahigit traynta na pinsan,Ikan pa ako trentang pinsan.
+S04-063,pandan,virac,Ikan pa ako trentang pinsan.,Igwa akong mahigit traynta na pinsan
+S04-064,virac,pandan,Dai ko ngani isi ang mga pangalan ninda.,Mai ko aram yu kilang mga pangaran.
+S04-064,pandan,virac,Mai ko aram yu kilang mga pangaran.,Dai ko ngani isi ang mga pangalan ninda.
+S04-065,virac,pandan,Normal ang dakulang pamilya uya.,Bistado ang kagsarig na pamilya dito
+S04-065,pandan,virac,Bistado ang kagsarig na pamilya dito,Normal ang dakulang pamilya uya.
+S04-076,virac,pandan,Tipigon ko mga an abanaban.,Tipigon ko abanaban.
+S04-076,pandan,virac,Tipigon ko abanaban.,Tipigon ko mga an abanaban.
+S04-077,virac,pandan,"Gibohon mo na ngunyan, bako abanaban.","Gibuha na ninto, bukong abanaban."
+S04-077,pandan,virac,"Gibuha na ninto, bukong abanaban.","Gibohon mo na ngunyan, bako abanaban."
+S04-079,virac,pandan,Sisay makuha ning tubig sa bobon?,Sino yu matabo ning tubig sa poso?
+S04-079,pandan,virac,Sino yu matabo ning tubig sa poso?,Sisay makuha ning tubig sa bobon?
+S04-080,virac,pandan,Gailig na ang tubig ta ngunyan.,Ikan na kami tubig ninto.
+S04-080,pandan,virac,Ikan na kami tubig ninto.,Gailig na ang tubig ta ngunyan.
+S05-011,virac,pandan,Dai ko sigurado kong papano uto iexplain.,Buko akong sigurado kong paino ko ipaliwanag to.
+S05-011,pandan,virac,Buko akong sigurado kong paino ko ipaliwanag to.,Dai ko sigurado kong papano uto iexplain.
+S05-012,virac,pandan,Purbaran ta solusyonan ang problema,Testingan ta daw na resolbahan yu problema.
+S05-012,pandan,virac,Testingan ta daw na resolbahan yu problema.,Purbaran ta solusyonan ang problema
+S05-013,virac,pandan,paki basa po yung page twenty-five ning libro mo ning kusog,Basahon mo ning makusog yu page 25 ning imong libro.
+S05-013,pandan,virac,Basahon mo ning makusog yu page 25 ning imong libro.,paki basa po yung page twenty-five ning libro mo ning kusog
+S05-015,virac,pandan,Anong ibig sabihon ning word na ini?,Ano ibig sabihon ning tataramon na to?
+S05-015,pandan,virac,Ano ibig sabihon ning tataramon na to?,Anong ibig sabihon ning word na ini?
+S05-021,virac,pandan,Dai ko natapos ang sakuyang assignment,Mai ko natapos yu assignment ko.
+S05-021,pandan,virac,Mai ko natapos yu assignment ko.,Dai ko natapos ang sakuyang assignment
+S05-022,virac,pandan,Hata dai mo yun tinapos?,Tayon ta Mai mo man yun tinapos?
+S05-022,pandan,virac,Tayon ta Mai mo man yun tinapos?,Hata dai mo yun tinapos?
+S05-023,virac,pandan,"Nagkaigwa ning brownout, kaya ang lampara nimi dai ning gas.","Nag brownout, tas Mai pa ning gas Yu patintihan namo"
+S05-023,pandan,virac,"Nag brownout, tas Mai pa ning gas Yu patintihan namo","Nagkaigwa ning brownout, kaya ang lampara nimi dai ning gas."
+S05-024,virac,pandan,Buda tapuson mo an pag lunch break,Di tapuson mo habang lunch break.
+S05-024,pandan,virac,Di tapuson mo habang lunch break.,Buda tapuson mo an pag lunch break
+S05-025,virac,pandan,Ipasa mo su gibohon mo bago matapos aldaw,Ipasa mo yung homework mo bago mag alas dose ning gabi
+S05-025,pandan,virac,Ipasa mo yung homework mo bago mag alas dose ning gabi,Ipasa mo su gibohon mo bago matapos aldaw
+S05-031,virac,pandan,"Salamat, Kaipo ko talaga ning tuwang","Mabalos, kaipuhan ko talaga ning tabang mo."
+S05-031,pandan,virac,"Mabalos, kaipuhan ko talaga ning tabang mo.","Salamat, Kaipo ko talaga ning tuwang"
+S05-032,virac,pandan,Kamusta ka sa quiz?,Igpainano mo yu quiz?
+S05-032,pandan,virac,Igpainano mo yu quiz?,Kamusta ka sa quiz?
+S05-033,virac,pandan,Nakakuha lang ako ning duwang maling sagot.,Dawha sana yu mali ko.
+S05-033,pandan,virac,Dawha sana yu mali ko.,Nakakuha lang ako ning duwang maling sagot.
+S05-035,virac,pandan,na bagsak ko yung last na quiz,Bagsak ako sa nakaaging quiz.
+S05-035,pandan,virac,Bagsak ako sa nakaaging quiz.,na bagsak ko yung last na quiz
+S05-051,virac,pandan,Sisay ang wala ngunyan,Sino yu absent ninto?
+S05-051,pandan,virac,Sino yu absent ninto?,Sisay ang wala ngunyan
+S05-052,virac,pandan,absent si maria ta may namati,Mai nagloog si Maria ta igakarudog siya.
+S05-052,pandan,virac,Mai nagloog si Maria ta igakarudog siya.,absent si maria ta may namati
+S05-053,virac,pandan,Pwede bang idala niyo ang sainyang assignment?,Ikan ba pwedeng magdara ning kiyang assignment?
+S05-053,pandan,virac,Ikan ba pwedeng magdara ning kiyang assignment?,Pwede bang idala niyo ang sainyang assignment?
+S05-055,virac,pandan,Pleae maglinya bago ka maghari paluwas.,Maglinya nguna tabi bago magluwas.
+S05-055,pandan,virac,Maglinya nguna tabi bago magluwas.,Pleae maglinya bago ka maghari paluwas.
+S06-061,virac,pandan,na kagat ka ba ning ayam?,Nakagat ka ning ayam?
+S06-061,pandan,virac,Nakagat ka ning ayam?,na kagat ka ba ning ayam?
+S06-063,virac,pandan,kaipo mo magpatudok ning anti rabies,Kaipuhan mo magpatudok ning anti-rabies.
+S06-063,pandan,virac,Kaipuhan mo magpatudok ning anti-rabies.,kaipo mo magpatudok ning anti rabies
+S06-064,virac,pandan,sain ako makapa tuldok ning anti rabies,Siin ako makakuha ning pangtudok na anti-rabies?
+S06-064,pandan,virac,Siin ako makakuha ning pangtudok na anti-rabies?,sain ako makapa tuldok ning anti rabies
+S06-065,virac,pandan,Igwa ning anti-rabies sa provincial hospital,Ikan bakuna laban sa rabies yung provincial hospital
+S06-065,pandan,virac,Ikan bakuna laban sa rabies yung provincial hospital,Igwa ning anti-rabies sa provincial hospital
+S06-071,virac,pandan,Arin na tingo gakulog?,Arin sa tingo mo yu gahapdos?
+S06-071,pandan,virac,Arin sa tingo mo yu gahapdos?,Arin na tingo gakulog?
+S06-072,virac,pandan,Ang tingo sa baba na bandang wala makulog,Yu tingo ko sa ibaba sa wala mahapdos.
+S06-072,pandan,virac,Yu tingo ko sa ibaba sa wala mahapdos.,Ang tingo sa baba na bandang wala makulog
+S06-073,virac,pandan,Dapat magpahiling ka sa dentista,Kaipuhan mo magpatanaw sa dentista
+S06-073,pandan,virac,Kaipuhan mo magpatanaw sa dentista,Dapat magpahiling ka sa dentista
+S06-074,virac,pandan,igwa ba ning dentist sa town,Ikan dun dentista sa banwa?
+S06-074,pandan,virac,Ikan dun dentista sa banwa?,igwa ba ning dentist sa town
+S06-075,virac,pandan,igwa jan ning dentist harani sa plaza,Ikan ning dentista harani sa plaza.
+S06-075,pandan,virac,Ikan ning dentista harani sa plaza.,igwa jan ning dentist harani sa plaza
+S07-041,virac,pandan,exciting para sa mga aki ang fireworks,Nakaugma sa mga bata yu mga paputok.
+S07-041,pandan,virac,Nakaugma sa mga bata yu mga paputok.,exciting para sa mga aki ang fireworks
+S07-042,virac,pandan,"Ilaog mo sana ang mga ayam, takot sinda sa paputok.","Mai mo pagpaluwason yu mga ayam, takot sila sa paputok."
+S07-042,pandan,virac,"Mai mo pagpaluwason yu mga ayam, takot sila sa paputok.","Ilaog mo sana ang mga ayam, takot sinda sa paputok."
+S07-043,virac,pandan,Nahiling mo ba ang parada ngunyan na aga?,Nakita mo yu parada nintong aga?
+S07-043,pandan,virac,Nakita mo yu parada nintong aga?,Nahiling mo ba ang parada ngunyan na aga?
+S07-044,virac,pandan,Makulay ang mga bado kaso nag parada,Yu parada kadakor ning makukulay na costume.
+S07-044,pandan,virac,Yu parada kadakor ning makukulay na costume.,Makulay ang mga bado kaso nag parada
+S07-045,virac,pandan,nag sayaw ang mga studyante sa kalsada,Gasayaw yu mga estudyante sa kalsada.
+S07-045,pandan,virac,Gasayaw yu mga estudyante sa kalsada.,nag sayaw ang mga studyante sa kalsada
+S07-066,virac,pandan,mag isug kamo,Mag-usog gabos nganing dukot-dukot.
+S07-066,pandan,virac,Mag-usog gabos nganing dukot-dukot.,mag isug kamo
+S07-067,virac,pandan,"Gulo, salo, duwa, tolo.","Magguro, sado, dawha, tatlo."
+S07-067,pandan,virac,"Magguro, sado, dawha, tatlo.","Gulo, salo, duwa, tolo."
+S07-068,virac,pandan,"Makuha pa kita ning salo, ang sakong mga mata nakasarado.","Sado pa, nakasirado yu akong mga mata."
+S07-068,pandan,virac,"Sado pa, nakasirado yu akong mga mata.","Makuha pa kita ning salo, ang sakong mga mata nakasarado."
+S07-070,virac,pandan,syempre mapunta ako,"Siyempre iso, mapunta ako."
+S07-070,pandan,virac,"Siyempre iso, mapunta ako.",syempre mapunta ako
+S07-076,virac,pandan,Ang mga lalaki dapat mag sul'ot ning barong.,Yu mga laraki dapat na magsurot ning barong.
+S07-076,pandan,virac,Yu mga laraki dapat na magsurot ning barong.,Ang mga lalaki dapat mag sul'ot ning barong.
+S07-077,virac,pandan,Kaipohan ko mag subri ning barong sa tugang ko,Kaipuhan ko magsubri ning barong saakong pugtong laraki.
+S07-077,pandan,virac,Kaipuhan ko magsubri ning barong saakong pugtong laraki.,Kaipohan ko mag subri ning barong sa tugang ko
+S07-078,virac,pandan,inano man ang Christmas sa harong mo?,Inano man yu Pasko sainyong baray?
+S07-078,pandan,virac,Inano man yu Pasko sainyong baray?,inano man ang Christmas sa harong mo?
+S07-080,virac,pandan,Ya buksan nimi su mga regalo pag nag madaling araw,Ig-abrihan namo yu among mga regalo ning gitnang gabi.
+S07-080,pandan,virac,Ig-abrihan namo yu among mga regalo ning gitnang gabi.,Ya buksan nimi su mga regalo pag nag madaling araw
+S07-091,virac,pandan,ga prepara kami ning dose na hugis bilog na prutas pampa swerte,Naghanda kami ning doseng bilog na prutas para sa swerte.
+S07-091,pandan,virac,Naghanda kami ning doseng bilog na prutas para sa swerte.,ga prepara kami ning dose na hugis bilog na prutas pampa swerte
+S07-092,virac,pandan,nakagibo ka ba ning new year resolution?,Naggibo ka man ning New Year resolution?
+S07-092,pandan,virac,Naggibo ka man ning New Year resolution?,nakagibo ka ba ning new year resolution?
+S07-094,virac,pandan,Tinalam ko man yan kang nakaaging taon.,Tinaram ko na yan yung last year pa
+S07-094,pandan,virac,Tinaram ko na yan yung last year pa,Tinalam ko man yan kang nakaaging taon.
+S07-095,virac,pandan,nagiging kumpleto ang gabos na pamilya pag igwang selebrasyon,Pigaburunyog ning mga selebrasyon yang mga pamilya.
+S07-095,pandan,virac,Pigaburunyog ning mga selebrasyon yang mga pamilya.,nagiging kumpleto ang gabos na pamilya pag igwang selebrasyon
+S08-031,virac,pandan,Matukaw kita sa taas.,Mauntad kita sa taas
+S08-031,pandan,virac,Mauntad kita sa taas,Matukaw kita sa taas.
+S08-032,virac,pandan,mas magayon ang view sa taas ning deck,Mag magayon yu view sa upper deck.
+S08-032,pandan,virac,Mag magayon yu view sa upper deck.,mas magayon ang view sa taas ning deck
+S08-033,virac,pandan,nakahiling ako ning mga dolphins uya,Nakakita ako ning dolphins dito.
+S08-033,pandan,virac,Nakakita ako ning dolphins dito.,nakahiling ako ning mga dolphins uya
+S08-034,virac,pandan,Pilang dolphins ang nahiling mo?,Pilang dolphins nakikita mo?
+S08-034,pandan,virac,Pilang dolphins nakikita mo?,Pilang dolphins ang nahiling mo?
+S08-035,virac,pandan,nakahiling ako ning dolphin mga lima,Nakakita ako ning limang dolphins.
+S08-035,pandan,virac,Nakakita ako ning limang dolphins.,nakahiling ako ning dolphin mga lima
+S08-051,virac,pandan,duwang beses ga tunong ang bus para magkaon,Nagpunok ning dawhang beses yu bus para magkaon.
+S08-051,pandan,virac,Nagpunok ning dawhang beses yu bus para magkaon.,duwang beses ga tunong ang bus para magkaon
+S08-052,virac,pandan,pilang minuto ang pag tunong?,Pilang minuto yu pagpunok?
+S08-052,pandan,virac,Pilang minuto yu pagpunok?,pilang minuto ang pag tunong?
+S08-054,virac,pandan,"Dai ka magpa late, ta ibayaan ka ning bus","Ayaw pagpamurhi, kundi mahari yu bus nawara ka."
+S08-054,pandan,virac,"Ayaw pagpamurhi, kundi mahari yu bus nawara ka.","Dai ka magpa late, ta ibayaan ka ning bus"
+S08-055,virac,pandan,"Excuse me, may nakatukaw na uya?","Tabi po, ikan gauntad dito?"
+S08-055,pandan,virac,"Tabi po, ikan gauntad dito?","Excuse me, may nakatukaw na uya?"
+S08-056,virac,pandan,"dai, maka tukaw ka uya","Mai, pwede ka mag-untad dito."
+S08-056,pandan,virac,"Mai, pwede ka mag-untad dito.","dai, maka tukaw ka uya"
+S08-057,virac,pandan,Pwede mo ba akong pukawan pag nakaabot na kita sa Quezon,Pwedeng pukawan mo ako pag asa Quezon na kita?
+S08-057,pandan,virac,Pwedeng pukawan mo ako pag asa Quezon na kita?,Pwede mo ba akong pukawan pag nakaabot na kita sa Quezon
+S08-058,virac,pandan,"I-mata taka, dai Ka mag-gamo","Pupukawan ta ka, mai ka magamo."
+S08-058,pandan,virac,"Pupukawan ta ka, mai ka magamo.","I-mata taka, dai Ka mag-gamo"
+S08-059,virac,pandan,Sain ka hari,Tagasiin ka?
+S08-059,pandan,virac,Tagasiin ka?,Sain ka hari
+S08-060,virac,pandan,"taga Virac, Catanduanes ako","Hari ako sa Virac, Catandunaes."
+S08-060,pandan,virac,"Hari ako sa Virac, Catandunaes.","taga Virac, Catanduanes ako"
+S08-061,virac,pandan,"Taga pandan ako, sa norteng dulo ning isla.","Hari akong Pandan, sa hilagang parte ning isla."
+S08-061,pandan,virac,"Hari akong Pandan, sa hilagang parte ning isla.","Taga pandan ako, sa norteng dulo ning isla."
+S08-063,virac,pandan,Bibisitahon ko su aki kong babayi,Bisitahon ko yu akong batang babayi.
+S08-063,pandan,virac,Bisitahon ko yu akong batang babayi.,Bibisitahon ko su aki kong babayi
+S08-064,virac,pandan,Mapunta ako jan para maghanap ning trabaho,Mapunta ako dun para maghanap ning trabaho.
+S08-064,pandan,virac,Mapunta ako dun para maghanap ning trabaho.,Mapunta ako jan para maghanap ning trabaho
+S08-086,virac,pandan,Ang limit ten kilos sana,Diyes kilos sana yu limit.
+S08-086,pandan,virac,Diyes kilos sana yu limit.,Ang limit ten kilos sana
+S08-088,virac,pandan,Ilipat ko ang pilang gamit sa saday kong bag,Ilipat ko yu iba kong gamit saakong kadaging bag.
+S08-088,pandan,virac,Ilipat ko yu iba kong gamit saakong kadaging bag.,Ilipat ko ang pilang gamit sa saday kong bag
+S08-089,virac,pandan,Dai mo pagwalaon ang boarding pass,Mai ipagwara yang imong boarding pass.
+S08-089,pandan,virac,Mai ipagwara yang imong boarding pass.,Dai mo pagwalaon ang boarding pass
+S08-090,virac,pandan,Na kansel ang flight nimi pano kalain ang panahon.,Mai na dagos yu among biyahe dahil sa bukong magayon yang panahon.
+S08-090,pandan,virac,Mai na dagos yu among biyahe dahil sa bukong magayon yang panahon.,Na kansel ang flight nimi pano kalain ang panahon.
+S09-016,virac,pandan,Anong klaseng trabaho ang yahanap niya?,Inanong trabaho yung iga hanap ba niya?
+S09-016,pandan,virac,Inanong trabaho yung iga hanap ba niya?,Anong klaseng trabaho ang yahanap niya?
+S09-017,virac,pandan,Gahanap siya ning trabaho bilang mekaniko o kaya konstraksyon,"Gahanap siya trabaho, pwedeng mekaniko o konstraksyon."
+S09-017,pandan,virac,"Gahanap siya trabaho, pwedeng mekaniko o konstraksyon.",Gahanap siya ning trabaho bilang mekaniko o kaya konstraksyon
+S09-018,virac,pandan,Ang bagong hotel buda restaurant gahanap ning matrabaho.,Yu bagong hotel buda restaurant kaipo nin partrabaho
+S09-018,pandan,virac,Yu bagong hotel buda restaurant kaipo nin partrabaho,Ang bagong hotel buda restaurant gahanap ning matrabaho.
+S09-019,virac,pandan,sain daw siya pwede mag apply?,Siin kita ma-apply?
+S09-019,pandan,virac,Siin kita ma-apply?,sain daw siya pwede mag apply?
+S09-020,virac,pandan,Dalahon niya dapat su application niya sa hotel office.,Dapat niyang darahon yu kiyang application sa hotel office.
+S09-020,pandan,virac,Dapat niyang darahon yu kiyang application sa hotel office.,Dalahon niya dapat su application niya sa hotel office.
+S09-021,virac,pandan,Anong documents ang kaipo niya,Anong mga dokumento yu kaipuhan?
+S09-021,pandan,virac,Anong mga dokumento yu kaipuhan?,Anong documents ang kaipo niya
+S09-022,virac,pandan,kaipuhan nya ning resume buda barangay clearance,Kaipuhan niya ning resume buda barangay clearance.
+S09-022,pandan,virac,Kaipuhan niya ning resume buda barangay clearance.,kaipuhan nya ning resume buda barangay clearance
+S09-023,virac,pandan,kaipuhan nya pati ning police clearance,Kaipuhan man niya ning police clearance.
+S09-023,pandan,virac,Kaipuhan man niya ning police clearance.,kaipuhan nya pati ning police clearance
+S09-024,virac,pandan,Sain siya makakuha ning police clearance?,Siin siya pwede magkuha ning police clearance?
+S09-024,pandan,virac,Siin siya pwede magkuha ning police clearance?,Sain siya makakuha ning police clearance?
+S09-025,virac,pandan,duman siya makakua sa campo,Pwede siya magkuha sa police station.
+S09-025,pandan,virac,Pwede siya magkuha sa police station.,duman siya makakua sa campo
+S09-031,virac,pandan,Kamusta ang interview mo,Inano man yu interbyu mo?
+S09-031,pandan,virac,Inano man yu interbyu mo?,Kamusta ang interview mo
+S09-034,virac,pandan,Ano ang tinalam mo sainda?,anong tig taram mo sakila?
+S09-034,pandan,virac,anong tig taram mo sakila?,Ano ang tinalam mo sainda?
+S09-056,virac,pandan,Ang sahod ko late ngunyan na bulan.,Murhi sahod ko nintong buran
+S09-056,pandan,virac,Murhi sahod ko nintong buran,Ang sahod ko late ngunyan na bulan.
+S09-057,virac,pandan,Kaipo ko magsubri ning imo hanggang aldaw ning bayadan.,Kaipuhan ko magsubri ning kwarta hanggang barayadan.
+S09-057,pandan,virac,Kaipuhan ko magsubri ning kwarta hanggang barayadan.,Kaipo ko magsubri ning imo hanggang aldaw ning bayadan.
+S09-059,virac,pandan,Bayadan ko ika pabalik ngunyan na biyernes.,Bayadan ta ka sa Biyernes.
+S09-059,pandan,virac,Bayadan ta ka sa Biyernes.,Bayadan ko ika pabalik ngunyan na biyernes.
+S09-060,virac,pandan,ga isip ako na mag quit sa trabaho ko,Gaisip ako na mahari na saakong trabaho
+S09-060,pandan,virac,Gaisip ako na mahari na saakong trabaho,ga isip ako na mag quit sa trabaho ko
+S09-087,virac,pandan,work from home ako ngunyan,Gatrabaho ako sa baray ninto.
+S09-087,pandan,virac,Gatrabaho ako sa baray ninto.,work from home ako ngunyan
+S09-088,virac,pandan,ano man ang yagibo mo sa harong?,Anoha igagibo mo sa baray?
+S09-088,pandan,virac,Anoha igagibo mo sa baray?,ano man ang yagibo mo sa harong?
+S09-089,virac,pandan,Gatutulo ako ning English online sa foreign students.,Gahuno ako ning English online sa mga estudyante sa ibang bansa.
+S09-089,pandan,virac,Gahuno ako ning English online sa mga estudyante sa ibang bansa.,Gatutulo ako ning English online sa foreign students.
+S09-090,virac,pandan,sapat na ba ang kusog ning internet uya?,Maispid man yu internet dito?
+S09-090,pandan,virac,Maispid man yu internet dito?,sapat na ba ang kusog ning internet uya?
+S10-041,virac,pandan,ang truck ning basura gaabot kada martes,Gapunta yu garbage truck kada Martes.
+S10-041,pandan,virac,Gapunta yu garbage truck kada Martes.,ang truck ning basura gaabot kada martes
+S10-043,virac,pandan,mag apod ka ning barangay office buda i report mo,Buran mo yu barangay office buda i-report mo.
+S10-043,pandan,virac,Buran mo yu barangay office buda i-report mo.,mag apod ka ning barangay office buda i report mo
+S10-045,virac,pandan,Kada banggi ang duwang tanod naka duty,Gurgabi naka duti pirmi yung dawhang tanod
+S10-045,pandan,virac,Gurgabi naka duti pirmi yung dawhang tanod,Kada banggi ang duwang tanod naka duty
+S10-071,virac,pandan,Trabahador ang ma ayos ning bubong sa basketball court.,Yu karpentero yu maayos ning atop ning basketball court.
+S10-071,pandan,virac,Yu karpentero yu maayos ning atop ning basketball court.,Trabahador ang ma ayos ning bubong sa basketball court.
+S10-072,virac,pandan,Ang mga youth council gatuwang para maka pondo,Yu konseho nin mga kabataan gakaipo nin kwarta
+S10-072,pandan,virac,Yu konseho nin mga kabataan gakaipo nin kwarta,Ang mga youth council gatuwang para maka pondo
+S10-073,virac,pandan,pano ba sinda ga ipon ning imo?,Painano nila pigapagrabi yu kwarta?
+S10-073,pandan,virac,Painano nila pigapagrabi yu kwarta?,pano ba sinda ga ipon ning imo?
+S10-074,virac,pandan,Gaganap sinda ning dance contest.,Gakupot sila ning dance contest.
+S10-074,pandan,virac,Gakupot sila ning dance contest.,Gaganap sinda ning dance contest.
+S10-075,virac,pandan,Lambang team kaipohan magbayad ning entry fee,Kada team mabayad para sa pagloog
+S10-075,pandan,virac,Kada team mabayad para sa pagloog,Lambang team kaipohan magbayad ning entry fee
+S10-076,virac,pandan,Ang gana na team makakakuha ning pera na papremyo.,Yung mangganag grupo makakuha ning premyong kwarta
+S10-076,pandan,virac,Yung mangganag grupo makakuha ning premyong kwarta,Ang gana na team makakakuha ning pera na papremyo.
+S10-077,virac,pandan,Mabali ka sa dance contest?,Masado ka sa dance contest?
+S10-077,pandan,virac,Masado ka sa dance contest?,Mabali ka sa dance contest?
+S10-078,virac,pandan,maiba ako sa mga barkada ko na taga samo,Masado ako kaiba yu akong mga barkada sa kalsada.
+S10-078,pandan,virac,Masado ako kaiba yu akong mga barkada sa kalsada.,maiba ako sa mga barkada ko na taga samo
+S10-079,virac,pandan,ga practice kami kaga banggi after dinner,Gaensayo kami kada gabi pakapanghapon.
+S10-079,pandan,virac,Gaensayo kami kada gabi pakapanghapon.,ga practice kami kaga banggi after dinner
+S10-080,virac,pandan,ga reklamo ang mga kapit bahay ta sa ribok,Gareklamo na yu among mga kataraning sa baray dahil sa libok.
+S10-080,pandan,virac,Gareklamo na yu among mga kataraning sa baray dahil sa libok.,ga reklamo ang mga kapit bahay ta sa ribok
+ADD26-0031,virac,pandan,An matiyagang pagtrabaho nagdara sa kapangganahan.,Yang pagpursigi iso yang susi nganing maging mapanggana ka sa buhay.
+ADD26-0031,pandan,virac,Yang pagpursigi iso yang susi nganing maging mapanggana ka sa buhay.,An matiyagang pagtrabaho nagdara sa kapangganahan.
+ADD26-0032,virac,pandan,Ini an satuyang huling proyekto sa pagsasalin.,Hanto yu atong huring project manungod sa translation corpus.
+ADD26-0032,pandan,virac,Hanto yu atong huring project manungod sa translation corpus.,Ini an satuyang huling proyekto sa pagsasalin.
+ADD26-0033,virac,pandan,Sain mo binakal ang badong ini?,Siin mo man binakar tong bado?
+ADD26-0033,pandan,virac,Siin mo man binakar tong bado?,Sain mo binakal ang badong ini?
+ADD26-0034,virac,pandan,Binakal ko ini sa mall sa mall.,Binakar ko to sa mall sa banwa.
+ADD26-0034,pandan,virac,Binakar ko to sa mall sa banwa.,Binakal ko ini sa mall sa mall.
+ADD26-0035,virac,pandan,Gusto mo magbasa nin mga libro?,Mahilig ka magbasa ning mga libro?
+ADD26-0035,pandan,virac,Mahilig ka magbasa ning mga libro?,Gusto mo magbasa nin mga libro?
+ADD26-0131,virac,pandan,Nagtrabaho kami nin marhay sa dataset na ini.,Trinabahuhan namo ning turtor tong dataset.
+ADD26-0131,pandan,virac,Trinabahuhan namo ning turtor tong dataset.,Nagtrabaho kami nin marhay sa dataset na ini.
+ADD26-0132,virac,pandan,Mabalos sa saimong padagos na suporta.,Mabalos saimong padagos na pagsuporta.
+ADD26-0132,pandan,virac,Mabalos saimong padagos na pagsuporta.,Mabalos sa saimong padagos na suporta.
+ADD26-0134,virac,pandan,Dai kang pakinabang na tawo.,Mai kang kamutangan na kaibahan.
+ADD26-0134,pandan,virac,Mai kang kamutangan na kaibahan.,Dai kang pakinabang na tawo.
+ADD26-0135,virac,pandan,Dai ta ka nasabutan.,Mai ta ka nanuman.
+ADD26-0135,pandan,virac,Mai ta ka nanuman.,Dai ta ka nasabutan.
+ADD26-0171,virac,pandan,Kinakaipuhan an katahimikan sa laog.,Dapat panatilihon yang katrangkiluhan sa loog.
+ADD26-0171,pandan,virac,Dapat panatilihon yang katrangkiluhan sa loog.,Kinakaipuhan an katahimikan sa laog.
+ADD26-0172,virac,pandan,Saradohon an tunog kan saimong cellphone.,Partukon mo yang tunog ning ring ning imong selpon.
+ADD26-0172,pandan,virac,Partukon mo yang tunog ning ring ning imong selpon.,Saradohon an tunog kan saimong cellphone.
+ADD26-0173,virac,pandan,Lagayon mo an mga libro sa estante.,Ibarik mo yung mga libro sa estante.
+ADD26-0173,pandan,virac,Ibarik mo yung mga libro sa estante.,Lagayon mo an mga libro sa estante.
+ADD26-0174,virac,pandan,Dai magsurat sa mga pahina kan libro.,Mai mo pagsuratan yang mga pahina.
+ADD26-0174,pandan,virac,Mai mo pagsuratan yang mga pahina.,Dai magsurat sa mga pahina kan libro.
+ADD26-0175,virac,pandan,Ingatan an pagkapot sa mga lumang dokumento.,Ingatan mo yang pagkupot sa mga lumang dokumento.
+ADD26-0175,pandan,virac,Ingatan mo yang pagkupot sa mga lumang dokumento.,Ingatan an pagkapot sa mga lumang dokumento.
+ADD26-0191,virac,pandan,Taguon an bulong sa dugang na lugar.,Itago yang burong sa dugang na lugar.
+ADD26-0191,pandan,virac,Itago yang burong sa dugang na lugar.,Taguon an bulong sa dugang na lugar.
+ADD26-0192,virac,pandan,Halayuon an mga bulong sa mga aki.,Iharayo mo yang mga burong sa mga bata.
+ADD26-0192,pandan,virac,Iharayo mo yang mga burong sa mga bata.,Halayuon an mga bulong sa mga aki.
+ADD26-0193,virac,pandan,Hilingon nin marhay an petsa kan expiration.,Kitaon mo ning turtor yang expiration date.
+ADD26-0193,pandan,virac,Kitaon mo ning turtor yang expiration date.,Hilingon nin marhay an petsa kan expiration.
+ADD26-0194,virac,pandan,Mag-inom nin tubig kasabay kan saimong bulong.,Sabayan mo ning pag-inom ning tubig yang burong.
+ADD26-0194,pandan,virac,Sabayan mo ning pag-inom ning tubig yang burong.,Mag-inom nin tubig kasabay kan saimong bulong.
+ADD26-0195,virac,pandan,"Magpaayad ka dretso, sakong barkada.","Magpadiyag ka, akong barkada."
+ADD26-0195,pandan,virac,"Magpadiyag ka, akong barkada.","Magpaayad ka dretso, sakong barkada."
+ADD26-0231,virac,pandan,Sa tingin mo nakatuwang so ni-review ta?,Sa tingin mo nakatabang yung pagreview ta?
+ADD26-0231,pandan,virac,Sa tingin mo nakatabang yung pagreview ta?,Sa tingin mo nakatuwang so ni-review ta?
+ADD26-0232,virac,pandan,"Iyo, pero bakong alog kaito na exam ang yaasahan ko.","Oho, pero mai ko igaasahan yung exam."
+ADD26-0232,pandan,virac,"Oho, pero mai ko igaasahan yung exam.","Iyo, pero bakong alog kaito na exam ang yaasahan ko."
+ADD26-0233,virac,pandan,Pano man lugod so duwang subject?,Una yu ibang dawhang subjects?
+ADD26-0233,pandan,virac,Una yu ibang dawhang subjects?,Pano man lugod so duwang subject?
+ADD26-0234,virac,pandan,Mayad man ta okay man yung mga resulta ta.,Madyag man ta ayos yung mga resulta.
+ADD26-0234,pandan,virac,Madyag man ta ayos yung mga resulta.,Mayad man ta okay man yung mga resulta ta.
+ADD26-0235,virac,pandan,Naogma ako na napasa ta so remedial.,Naugma ako na napasa nato yung remedial.
+ADD26-0235,pandan,virac,Naugma ako na napasa nato yung remedial.,Naogma ako na napasa ta so remedial.
+ADD26-0241,virac,pandan,Nagilumduman mo kung painano kita nag-adal ning tultol?,Nagilumduman mo kung inano kita nag-adar ning turtor?
+ADD26-0241,pandan,virac,Nagilumduman mo kung inano kita nag-adar ning turtor?,Nagilumduman mo kung painano kita nag-adal ning tultol?
+ADD26-0242,virac,pandan,"Iyo, halos dai na kita gakalatulog.","Oho, haros mai na kita magkaturog."
+ADD26-0242,pandan,virac,"Oho, haros mai na kita magkaturog.","Iyo, halos dai na kita gakalatulog."
+ADD26-0243,virac,pandan,Grabi ang nerbyos ko habang ga-exam,Grabing nerbyos ko habang ga-exam.
+ADD26-0243,pandan,virac,Grabing nerbyos ko habang ga-exam.,Grabi ang nerbyos ko habang ga-exam
+ADD26-0244,virac,pandan,"Iyo man ako, halos maringwan ko na gabos.","Iso man ako, diyabos ko malimtan gabos."
+ADD26-0244,pandan,virac,"Iso man ako, diyabos ko malimtan gabos.","Iyo man ako, halos maringwan ko na gabos."
+ADD26-0245,virac,pandan,Iga-asahan mo na na hababa score mo?,Ig-asahan mo na yun na hababang score?
+ADD26-0245,pandan,virac,Ig-asahan mo na yun na hababang score?,Iga-asahan mo na na hababa score mo?
+ADD26-0446,virac,pandan,Mag-inom ni tubig habang nasa sementeryo.,Mag-hydrate ka habang gabisita sa kamposanto.
+ADD26-0446,pandan,virac,Mag-hydrate ka habang gabisita sa kamposanto.,Mag-inom ni tubig habang nasa sementeryo.
+ADD26-0447,virac,pandan,Matukaw kita bangkô sa ilalom kan lilim.,Mauntad kita sa bangko na asa limpoy.
+ADD26-0447,pandan,virac,Mauntad kita sa bangko na asa limpoy.,Matukaw kita bangkô sa ilalom kan lilim.
+ADD26-0448,virac,pandan,Ang kulog nin bitis ko sa kakalakaw.,Naghapdos yu akong siki sa papanawpanaw.
+ADD26-0448,pandan,virac,Naghapdos yu akong siki sa papanawpanaw.,Ang kulog nin bitis ko sa kakalakaw.
+ADD26-0449,virac,pandan,Halos nalakaw an enterong sementeryo.,Haros entirong kamposanto pinanaw ta.
+ADD26-0449,pandan,virac,Haros entirong kamposanto pinanaw ta.,Halos nalakaw an enterong sementeryo.
+ADD26-0450,virac,pandan,Magpahingalo muna nin diit na minuto bago kita mahari.,Pagdiskanso nguna ning dwaging oras bago kita maghari.
+ADD26-0450,pandan,virac,Pagdiskanso nguna ning dwaging oras bago kita maghari.,Magpahingalo muna nin diit na minuto bago kita mahari.
+ADD26-0496,virac,pandan,Nagagamit kami nin uring sa pagluto.,Gagamit kami ning uring sa pagluto.
+ADD26-0496,pandan,virac,Gagamit kami ning uring sa pagluto.,Nagagamit kami nin uring sa pagluto.
+ADD26-0497,virac,pandan,Kinaptan nya an saiyang kuuku.,Kinuptanan niya yu kiyang kuku.
+ADD26-0497,pandan,virac,Kinuptanan niya yu kiyang kuku.,Kinaptan nya an saiyang kuuku.
+ADD26-0498,virac,pandan,Puno nin gapas an ulunan.,Puno ning gapas yu urunan.
+ADD26-0498,pandan,virac,Puno ning gapas yu urunan.,Puno nin gapas an ulunan.
+ADD26-0499,virac,pandan,Bilangon mo nin maray an kwarta.,Bilanga nguna yu kwarta ning turtor.
+ADD26-0499,pandan,virac,Bilanga nguna yu kwarta ning turtor.,Bilangon mo nin maray an kwarta.
+ADD26-0500,virac,pandan,Galayog an itom na uwak.,Galayog yung itom na uwak.
+ADD26-0500,pandan,virac,Galayog yung itom na uwak.,Galayog an itom na uwak.
+ADD26-0501,virac,pandan,Gadan na an tinanom.,Tigbak na yu masitas.
+ADD26-0501,pandan,virac,Tigbak na yu masitas.,Gadan na an tinanom.
+ADD26-0502,virac,pandan,Puno nin tap-ug an lamesa.,Puno ning alikabok yu lamesa.
+ADD26-0502,pandan,virac,Puno ning alikabok yu lamesa.,Puno nin tap-ug an lamesa.
+ADD26-0503,virac,pandan,Nakamati kami nin makusog na rinog.,Namati namo yu makusog na linog.
+ADD26-0503,pandan,virac,Namati namo yu makusog na linog.,Nakamati kami nin makusog na rinog.
+ADD26-0504,virac,pandan,Nakadakop an parasila nin halabang kasili sa dagat.,Nakakuha yu mga parlawod ning harangkaw na kasili sa dagat.
+ADD26-0504,pandan,virac,Nakakuha yu mga parlawod ning harangkaw na kasili sa dagat.,Nakadakop an parasila nin halabang kasili sa dagat.
+ADD26-0505,virac,pandan,Nagbakal sya nin walu na tinapay.,Nagbakar siya ning warong pidasong tinapay.
+ADD26-0505,pandan,virac,Nagbakar siya ning warong pidasong tinapay.,Nagbakal sya nin walu na tinapay.
+ADD26-0516,virac,pandan,May kutu sya sa saiyang buhok.,Ikan siya kuto sakiyang buhok.
+ADD26-0516,pandan,virac,Ikan siya kuto sakiyang buhok.,May kutu sya sa saiyang buhok.
+ADD26-0517,virac,pandan,Dai ko gustong mawala an sakong pitaka.,Mai ko man ginusto na mawara yu akong wallet.
+ADD26-0517,pandan,virac,Mai ko man ginusto na mawara yu akong wallet.,Dai ko gustong mawala an sakong pitaka.
+ADD26-0518,virac,pandan,Gasakat sa kahoy an ukay.,Gasakat yu ukay sa puno.
+ADD26-0518,pandan,virac,Gasakat yu ukay sa puno.,Gasakat sa kahoy an ukay.
+ADD26-0519,virac,pandan,Isara mo an saimong kimut pag-gakaon.,Isira mo yang kimot mo pagakaon ka.
+ADD26-0519,pandan,virac,Isira mo yang kimot mo pagakaon ka.,Isara mo an saimong kimut pag-gakaon.
+ADD26-0520,virac,pandan,Igwa sya nin syam na mangga.,Ikan siya siyam na mangga.
+ADD26-0520,pandan,virac,Ikan siya siyam na mangga.,Igwa sya nin syam na mangga.
+ADD26-0526,virac,pandan,Pigagamit an nawi sa paggibo nin matibay na basket.,Igagamit yang rattan sa paggibo ning matibay na basket.
+ADD26-0526,pandan,virac,Igagamit yang rattan sa paggibo ning matibay na basket.,Pigagamit an nawi sa paggibo nin matibay na basket.
+ADD26-0527,virac,pandan,Paki-otro man tabi an istorya.,Pakiutro man tabi yu istorya.
+ADD26-0527,pandan,virac,Pakiutro man tabi yu istorya.,Paki-otro man tabi an istorya.
+ADD26-0528,virac,pandan,Gusto kan ayam na magdalagan sa parke.,Gusto ning ayam na magdaragan sa park.
+ADD26-0528,pandan,virac,Gusto ning ayam na magdaragan sa park.,Gusto kan ayam na magdalagan sa parke.
+ADD26-0529,virac,pandan,Kaipuhan nya nin mahilut.,Kaipuhan niya ning masahe.
+ADD26-0529,pandan,virac,Kaipuhan niya ning masahe.,Kaipuhan nya nin mahilut.
+ADD26-0530,virac,pandan,Ano an saimong sinabi?,Ano yu pigtaram mo?
+ADD26-0530,pandan,virac,Ano yu pigtaram mo?,Ano an saimong sinabi?
+ADD26-0566,virac,pandan,Ipahiling mo sa ako an saimong dila.,Ipakita mo saako yu dila mo.
+ADD26-0566,pandan,virac,Ipakita mo saako yu dila mo.,Ipahiling mo sa ako an saimong dila.
+ADD26-0567,virac,pandan,Nagtao sya sa saiya nin benti na pesos.,Tinawan niya ako ning baynte pesos.
+ADD26-0567,pandan,virac,Tinawan niya ako ning baynte pesos.,Nagtao sya sa saiya nin benti na pesos.
+ADD26-0568,virac,pandan,Igwa akong duwa na tugang na lalaki.,Ikan ako dawhang pugtong laraki.
+ADD26-0568,pandan,virac,Ikan ako dawhang pugtong laraki.,Igwa akong duwa na tugang na lalaki.
+ADD26-0569,virac,pandan,Nagaagos an dugo sa mga ugat.,Gadaloy yu dugo sa mga ugat.
+ADD26-0569,pandan,virac,Gadaloy yu dugo sa mga ugat.,Nagaagos an dugo sa mga ugat.
+ADD26-0570,virac,pandan,Gusto nyang mag-suka.,Tipasuka siya.
+ADD26-0570,pandan,virac,Tipasuka siya.,Gusto nyang mag-suka.
+ADD26-0576,virac,pandan,Naging salong balu sya.,Bata pa siya nabaro.
+ADD26-0576,pandan,virac,Bata pa siya nabaro.,Naging salong balu sya.
+ADD26-0577,virac,pandan,Pahida an tukawan gamit an bado.,Punasi yu untadan ning bado.
+ADD26-0577,pandan,virac,Punasi yu untadan ning bado.,Pahida an tukawan gamit an bado.
+ADD26-0578,virac,pandan,Pilia an saimong tatalamon nin marhay.,Pilion mo ning turtor yu mga tataramon na itaram mo.
+ADD26-0578,pandan,virac,Pilion mo ning turtor yu mga tataramon na itaram mo.,Pilia an saimong tatalamon nin marhay.
+ADD26-0579,virac,pandan,Naglakaw an wati sa daga.,Nagkamang sa labo yu urod.
+ADD26-0579,pandan,virac,Nagkamang sa labo yu urod.,Naglakaw an wati sa daga.
+ADD26-0580,virac,pandan,Igwang dose na bulan sa salong taon.,Ikan ning doseng buran yang sadong taon.
+ADD26-0580,pandan,virac,Ikan ning doseng buran yang sadong taon.,Igwang dose na bulan sa salong taon.
+ADD26-0656,virac,pandan,Gustong-gusto kan mga aki an mag dalagan nin daing sapatos sa bitis.,Gustong-gusto ning mga bata na magdaragan ning nakasiki sa damuhan.
+ADD26-0656,pandan,virac,Gustong-gusto ning mga bata na magdaragan ning nakasiki sa damuhan.,Gustong-gusto kan mga aki an mag dalagan nin daing sapatos sa bitis.
+ADD26-0657,virac,pandan,Gagibo kami nin mga saday na halong na dugi sa natad.,Naggibo kami ning mga kagdaging lupak na baray sa bakuran.
+ADD26-0657,pandan,virac,Naggibo kami ning mga kagdaging lupak na baray sa bakuran.,Gagibo kami nin mga saday na halong na dugi sa natad.
+ADD26-0658,virac,pandan,Gasakat kami kaidto sa dakulang puno nin mangga kada hapon.,Ninyon gasakat kami ning kagsarig na puno ning mangga kada hapon.
+ADD26-0658,pandan,virac,Ninyon gasakat kami ning kagsarig na puno ning mangga kada hapon.,Gasakat kami kaidto sa dakulang puno nin mangga kada hapon.
+ADD26-0659,virac,pandan,Gapalayog kami nin papel na saranggola sa may hangin sa kalangitan.,Gapalayog kami ning mga papel na bulador sa mahangin na kalangitan.
+ADD26-0659,pandan,virac,Gapalayog kami ning mga papel na bulador sa mahangin na kalangitan.,Gapalayog kami nin papel na saranggola sa may hangin sa kalangitan.
+ADD26-0660,virac,pandan,Gakawat kami kaidto nin jolen sa daga.,Gapaninyaw kami ning jolen sa sarog.
+ADD26-0660,pandan,virac,Gapaninyaw kami ning jolen sa sarog.,Gakawat kami kaidto nin jolen sa daga.
+ADD26-0671,virac,pandan,Nag-hibi kami kan natapos na an klase para sa bakasyon.,Nakakaiyak kami pag natapos na yu klase para magbakasyon.
+ADD26-0671,pandan,virac,Nakakaiyak kami pag natapos na yu klase para magbakasyon.,Nag-hibi kami kan natapos na an klase para sa bakasyon.
+ADD26-0672,virac,pandan,An mga aldaw kan tag-init awat asin puno nin mga pagbiyahe.,Huray yung summer buda puno ning pakikipagsapalaran.
+ADD26-0672,pandan,virac,Huray yung summer buda puno ning pakikipagsapalaran.,An mga aldaw kan tag-init awat asin puno nin mga pagbiyahe.
+ADD26-0673,virac,pandan,Nakadakop kami nin saday na sila sa malinig na sapa.,Nakakuha kami ning kadaging isda sa malinig na sapa.
+ADD26-0673,pandan,virac,Nakakuha kami ning kadaging isda sa malinig na sapa.,Nakadakop kami nin saday na sila sa malinig na sapa.
+ADD26-0674,virac,pandan,An paghiling nin alitaptap sa banggi may kakaibang milagro.,Yung pagmamasid sa mga alitaptap sa gabi baga magic.
+ADD26-0674,pandan,virac,Yung pagmamasid sa mga alitaptap sa gabi baga magic.,An paghiling nin alitaptap sa banggi may kakaibang milagro.
+ADD26-0675,virac,pandan,Hinahari kan samong paha an pag-inom nin sariwang sabaw nin tipong.,Igahari yan imong uhaw ning pag-inom ning sariwang sabaw ning butong.
+ADD26-0675,pandan,virac,Igahari yan imong uhaw ning pag-inom ning sariwang sabaw ning butong.,Hinahari kan samong paha an pag-inom nin sariwang sabaw nin tipong.
+ADD26-0691,virac,pandan,Igwang makusog na bagyo na matama sa satong isla.,Ikan makusog na bagyo na papaloog saatong isla.
+ADD26-0691,pandan,virac,Ikan makusog na bagyo na papaloog saatong isla.,Igwang makusog na bagyo na matama sa satong isla.
+ADD26-0692,virac,pandan,An makusog na ulan nagdadala nin baha sa mga hababang kalsada.,Yang makusog na uran gakawsa ning pagbaha sa mga hababang kalsada.
+ADD26-0692,pandan,virac,Yang makusog na uran gakawsa ning pagbaha sa mga hababang kalsada.,An makusog na ulan nagdadala nin baha sa mga hababang kalsada.
+ADD26-0693,virac,pandan,Nauyag kan makusog na hangin an mga atop kan dakol na halong.,Nauyag ning makusog na hangin yu mga bubong ning mga baray.
+ADD26-0693,pandan,virac,Nauyag ning makusog na hangin yu mga bubong ning mga baray.,Nauyag kan makusog na hangin an mga atop kan dakol na halong.
+ADD26-0694,virac,pandan,Naghampas an mga halangkaw na alon sa baybayon.,Garapado sa baybayon yang makukusog na suoy.
+ADD26-0694,pandan,virac,Garapado sa baybayon yang makukusog na suoy.,Naghampas an mga halangkaw na alon sa baybayon.
+ADD26-0695,virac,pandan,Itinaas kan opisina kan panahon an signal kan bagyo.,Initaas ning opisina ning panahon yung signal ning bagyo.
+ADD26-0695,pandan,virac,Initaas ning opisina ning panahon yung signal ning bagyo.,Itinaas kan opisina kan panahon an signal kan bagyo.
+ADD26-0696,virac,pandan,Magtago nin sapat na malinig na tubig na mainum sa laog kan halong.,Mag-imbak ning sapat na malinig na inumon na tubig sa loog ning imong baray.
+ADD26-0696,pandan,virac,Mag-imbak ning sapat na malinig na inumon na tubig sa loog ning imong baray.,Magtago nin sapat na malinig na tubig na mainum sa laog kan halong.
+ADD26-0697,virac,pandan,Nagtuwad na an mga dakulang puno dahil sa makusog na hangin.,Nanggakaturumba yung kagsarig na puno dahil sa makusog na hangin.
+ADD26-0697,pandan,virac,Nanggakaturumba yung kagsarig na puno dahil sa makusog na hangin.,Nagtuwad na an mga dakulang puno dahil sa makusog na hangin.
+ADD26-0698,virac,pandan,Dalhon sa laog nin halong an saimong mga alagang hayop para sa kaligtasan.,Iloog mo yu imong mga alaga para sakilang kaligtasan.
+ADD26-0698,pandan,virac,Iloog mo yu imong mga alaga para sakilang kaligtasan.,Dalhon sa laog nin halong an saimong mga alagang hayop para sa kaligtasan.
+ADD26-0699,virac,pandan,Madari na nag-iitaas an tubig sa salug.,Madari na gaitaas yu tubig.
+ADD26-0699,pandan,virac,Madari na gaitaas yu tubig.,Madari na nag-iitaas an tubig sa salug.
+ADD26-0700,virac,pandan,Magprepara nin mga delata na pagkaon para sa pamilya.,Magpreparar ning mga delatang pagkaon para sa pamilya.
+ADD26-0700,pandan,virac,Magpreparar ning mga delatang pagkaon para sa pamilya.,Magprepara nin mga delata na pagkaon para sa pamilya.

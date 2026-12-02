@@ -1,0 +1,6 @@
+﻿model,BLEU,chrFpp,origin
+historical_anticopy_full,16.3596,45.1372,prior notebook results
+historical_direct_only_epoch4,17.1309,45.5127,prior notebook results
+historical_english_first_epoch2,17.1457,45.6261,prior notebook results
+historical_english_rehearsal_epoch1,17.3259,45.6644,prior notebook results
+new_70_15_15_selected,16.863,45.8446,this notebook on same 172 original validation rows

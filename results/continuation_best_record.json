@@ -1,0 +1,20 @@
+{
+  "stage": "continuation",
+  "epoch": 3,
+  "global_optimizer_step": 3216,
+  "train_raw_loss": 0.504168,
+  "val_raw_loss": 0.8066604314776866,
+  "n": 460,
+  "BLEU": 21.3237,
+  "chrFpp": 48.0484,
+  "TER": 63.2311,
+  "EOS_pct": 100.0,
+  "copy_pct": 3.7,
+  "hitcap_pct": 0.0,
+  "elapsed_min": 13.51,
+  "is_smoke_test": false,
+  "optimizer_steps_this_epoch": 134,
+  "learning_rate": 2e-05,
+  "train_examples": 2144,
+  "adapter_path": "/content/drive/MyDrive/Catanduanes_ByT5_70_15_15_Colab/runs/RUN_20261201-055526-696520/02_direct_continuation/epoch_03/adapter"
+}

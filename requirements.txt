@@ -1,0 +1,21 @@
+# Install in a separate, compatible Python environment; do not overwrite the existing CUDA stack blindly.
+# Torch, Transformers, PEFT were previously successful in the user's training environment.
+fastapi>=0.110,<1
+uvicorn>=0.30,<1
+pydantic>=2,<3
+transformers>=4.45,<6
+peft>=0.15,<1
+accelerate>=0.28,<2
+torch>=2.5
+sentencepiece>=0.1.99
+safetensors>=0.4
+pandas>=2.0
+numpy>=1.26
+sacrebleu>=2.4
+
+# App structural test dependencies
+pytest>=8,<10
+httpx>=0.27,<1
+
+tqdm>=4.65
+packaging>=23

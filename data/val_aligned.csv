@@ -1,0 +1,231 @@
+﻿ID,Set,Topic,Block,English,Virac 1,Virac 2,Pandan 1,Split,Split_70_15_15
+S01-012,S01,Market and Grocery Shopping,S01-B03,Then I'll buy only a quarter kilo.,tapos mabakal ako ning one fourth,,Di mabakar sana ako ning 1/4 kilo.,val,val
+S01-013,S01,Market and Grocery Shopping,S01-B03,Do you have garlic?,igwa kamong bawang?,,Ikan ka bawang?,val,val
+S01-014,S01,Market and Grocery Shopping,S01-B03,We don't have garlic today.,dai kami ning bawang ngunyan,,Mai kitang bawang ninto.,val,val
+S01-015,S01,Market and Grocery Shopping,S01-B03,The garlic will arrive tomorrow morning.,Ang bawang maabot saagang aga,,Maabot yu bawang saagang aga.,val,val
+S01-066,S01,Market and Grocery Shopping,S01-B14,I forgot to bring the list.,Naringwan ko idala su lista,,Nalimtan ko darhon yung listahan.,val,val
+S01-067,S01,Market and Grocery Shopping,S01-B14,What else do we need to buy?,ano pa ba ang kaipohan tang bakalon?,,Ano pa yung mga kaipuhan tang bakaron?,val,val
+S01-068,S01,Market and Grocery Shopping,S01-B14,"We still need rice, bread, sugar, and cooking oil.","Kaipo ta man siyempre ning bagas, tinapay, asukar, buda mantika",,"Kaipuhan pa nato ning bagas, tinapay, asukar, buda lana.",val,val
+S01-069,S01,Market and Grocery Shopping,S01-B14,Where can I buy rice?,Sain ako makabal bagas?,,Siin ako pwede magbakar ning bagas?,val,val
+S01-070,S01,Market and Grocery Shopping,S01-B14,The rice store is beside the fish section.,nasa kataning ning fish section ang tindahan ning bagas,,Kataning ning gatinda ning mga isda yu tindahan ning bagas.,val,val
+S02-076,S02,Fishing and the Sea,S02-B16,"The wind is changing, and it might rain.","baging gaiba ang ihip ning hangin, baad magulan",,"Nagbago yu hangin, baga mauran.",val,val
+S02-077,S02,Fishing and the Sea,S02-B16,Can you steer the boat?,Pwede mo bang i-maniobra ang bangka,,Kaya mo mag maneho ning bangka,val,val
+S02-078,S02,Fishing and the Sea,S02-B16,I'll steer while you fix the rope.,Ako maniobra habang ika gaayos ning lubid.,,Ako yu mamaniobra habang ikaw ayuson mo yu pisi.,val,val
+S02-079,S02,Fishing and the Sea,S02-B16,We arrived at the shore before sunrise.,Nagabot kami sa baybayon bago magtaas ang aldaw.,,Nakaabot kami sa baybayon bago magluwas ang ardaw.,val,val
+S02-080,S02,Fishing and the Sea,S02-B16,The children ran to the beach to meet us.,Ang mga aki nagdalagan papunta sa beach para itagbo kami,,Yu mga bata nagbuag sa dagat ninyo matanaw kami.,val,val
+S02-091,S02,Fishing and the Sea,S02-B19,Can I come with you?,Pwede taka ba ibahan?,,Pwede ako mag-iba saimo?,val,val
+S02-092,S02,Fishing and the Sea,S02-B19,"You can come, but you have to help.","Pwede ka magpunta, pero kaipohan mo magtuwang",,"Pwede ka magpunta, pero kaipuhan mo magtabang.",val,val
+S02-093,S02,Fishing and the Sea,S02-B19,"Bring a jacket, because the wind gets cold at night.","Magdala ka ning jacket, ta pano ang hangin nagiging maripot pag banggi",,Magdara kang jacket ta malipot yung hangin pag gabi,val,val
+S02-094,S02,Fishing and the Sea,S02-B19,Don't forget to bring your own food.,Dai ringwan magdala ning sadiling kaunon,,Mai paglimutan na magdara ning sadili mong pagkaon.,val,val
+S02-095,S02,Fishing and the Sea,S02-B19,"I'll bring rice, dried fish, and hot coffee.","Madala ako maluto, badi, buda mainit na kape.",,"Darahon ko yu bagas, dugang na isda, buda mainit na kape.",val,val
+S03-046,S03,Farming and Abaca,S03-B10,That's a long time to wait for a harvest.,Awat na oras an ning paghalat ning alanihan,,Huray na panahon yang huhuraton bago makaani.,train,val
+S03-047,S03,Farming and Abaca,S03-B10,What will you do while you wait?,ano ang gigibohon mo habang gahalat?,,Anong gigibuhon mo habang gahurat?,train,val
+S03-048,S03,Farming and Abaca,S03-B10,We will plant vegetables in the meantime.,Matanom kita ning gulay sa ngunyan.,,Matinaman nguna kita ning mga gulay.,train,val
+S03-049,S03,Farming and Abaca,S03-B10,What vegetables do you plant?,Anong gulay ang yatanom nimo?,,Anong mga gulay yu imong pigatinaman?,train,val
+S03-050,S03,Farming and Abaca,S03-B10,"We plant eggplant, squash, and string beans.","Gatanom kami ning talong, kalabasa, buda tawge",,"Nagtinaman kami ning tarong, karbasa, buda baratong.",train,val
+S03-082,S03,Farming and Abaca,S03-B17,Who will take care of the farm when you're old?,Sisay ang ma ataman ning palayan pag gurang ka na?,,Sino yu maalaga ning imong lati pag naggurang ka na?,train,val
+S03-084,S03,Farming and Abaca,S03-B17,Young people don't want to farm anymore.,Ang mga aki habo na mag uma ngunyan,,Yang mga dwaging bata ninto dili na maglati.,train,val
+S03-085,S03,Farming and Abaca,S03-B17,They think farming is only for poor people.,ang isi ninda ang pagsasaka para sana sa mga pobre,,Huna nila sa pobre sana ang pag uma,train,val
+S03-091,S03,Farming and Abaca,S03-B19,I start working at five in the morning.,Gapuon ako mag trabaho ning alas singko ning aga.,,Gatrabaho na ako ning alas singko ning aga.,val,val
+S03-092,S03,Farming and Abaca,S03-B19,We rest at noon when the sun is too hot.,mapahingalo kita ning hapon ta ang aldaw mainit,,Gapahingaro kami pag udto pag grabing init yang panahon.,val,val
+S03-094,S03,Farming and Abaca,S03-B19,Do you bring lunch to the field?,ga dara ka ba ning lunch sa field?,,Nagdara ka ning pangudtuhan sa uma?,val,val
+S03-095,S03,Farming and Abaca,S03-B19,My wife brings lunch to the field every day.,Ang agom ko gadala ning pangudtohan sa uma kada aldaw.,,Gadara yu akong asawa ning pangudtuhan sa uma urardaw.,val,val
+S03-096,S03,Farming and Abaca,S03-B20,We eat together under the mango tree.,sabay kami nagkaon sa ilalom ning puno ning mangga,,Sabay kaming gakaon sa baba ning puno ning manga,val,val
+S03-097,S03,Farming and Abaca,S03-B20,Farm food always tastes better.,mas masilam ang pagkaon sa farm,,Masiram ang pagkaon pirmi na hari sa uma,val,val
+S03-098,S03,Farming and Abaca,S03-B20,Will you help me harvest next week?,tutuwangan mo ba ako sa harvest next week?,,Tabangan mo ako mag-ani sa masunod na semana?,val,val
+S03-099,S03,Farming and Abaca,S03-B20,"Of course, I'll be there early.","Siyempre, agap ako maabot",,"Siyempre iso, agap ako mapunta..",val,val
+S03-100,S03,Farming and Abaca,S03-B20,I'll cook a big lunch for everyone who helps.,Maluto akong ning dakol na pangudtohan para sa gabos na nagtuwang,,Maluto ako ning grabing pagkaon sq gabos na nagtabang,val,val
+S04-031,S04,Family and Home Life,S04-B07,The broom is behind the kitchen door.,Yang samhod nasa likod ning purtahan ning kusina.,,Yu sighid asa tinahan ning purtahan sa kusina.,val,val
+S04-032,S04,Family and Home Life,S04-B07,Do you have your own room?,Igwa ka ning sadili mong kwarto?,,Ikan ka sadili mong kwarto,val,val
+S04-034,S04,Family and Home Life,S04-B07,She talks in her sleep.,Gatalam siya habang gakatulog,,Gamungaw-mungaw siya.,val,val
+S04-035,S04,Family and Home Life,S04-B07,Sometimes she keeps me awake.,"minsan, dai niya ako yapakatulog",,"Minsan, mai niya ako pigapakaturog.",val,val
+S04-061,S04,Family and Home Life,S04-B13,All my cousins and my uncle are there.,gabos na pinsan buda tito ko ay anduman,,gabos na pinsan ko tas tito ko adun,train,val
+S04-062,S04,Family and Home Life,S04-B13,How many cousins do you have?,Pilang pinsan ang igwa ka,,Pila yu pinsan mo?,train,val
+S04-063,S04,Family and Home Life,S04-B13,I have more than thirty cousins.,Igwa akong mahigit traynta na pinsan,,Ikan pa ako trentang pinsan.,train,val
+S04-064,S04,Family and Home Life,S04-B13,I don't even know all their names.,Dai ko ngani isi ang mga pangalan ninda.,,Mai ko aram yu kilang mga pangaran.,train,val
+S04-065,S04,Family and Home Life,S04-B13,Big families are common here.,Normal ang dakulang pamilya uya.,,Bistado ang kagsarig na pamilya dito,train,val
+S04-076,S04,Family and Home Life,S04-B16,I'll fold them later.,Tipigon ko mga an abanaban.,,Tipigon ko abanaban.,val,val
+S04-077,S04,Family and Home Life,S04-B16,"Do it now, not later.","Gibohon mo na ngunyan, bako abanaban.",,"Gibuha na ninto, bukong abanaban.",val,val
+S04-079,S04,Family and Home Life,S04-B16,Who will fetch water from the well?,Sisay makuha ning tubig sa bobon?,,Sino yu matabo ning tubig sa poso?,val,val
+S04-080,S04,Family and Home Life,S04-B16,We have running water now.,Gailig na ang tubig ta ngunyan.,,Ikan na kami tubig ninto.,val,val
+S05-011,S05,School and Classroom,S05-B03,I'm not sure how to explain it.,Dai ko sigurado kong papano uto iexplain.,,Buko akong sigurado kong paino ko ipaliwanag to.,val,val
+S05-012,S05,School and Classroom,S05-B03,Let's try to solve the problem together.,Purbaran ta solusyonan ang problema,,Testingan ta daw na resolbahan yu problema.,val,val
+S05-013,S05,School and Classroom,S05-B03,Please read page twenty-five of your book aloud.,paki basa po yung page twenty-five ning libro mo ning kusog,,Basahon mo ning makusog yu page 25 ning imong libro.,val,val
+S05-015,S05,School and Classroom,S05-B03,What does this word mean?,Anong ibig sabihon ning word na ini?,,Ano ibig sabihon ning tataramon na to?,val,val
+S05-021,S05,School and Classroom,S05-B05,I didn't finish my homework.,Dai ko natapos ang sakuyang assignment,,Mai ko natapos yu assignment ko.,train,val
+S05-022,S05,School and Classroom,S05-B05,Why didn't you finish it?,Hata dai mo yun tinapos?,,Tayon ta Mai mo man yun tinapos?,train,val
+S05-023,S05,School and Classroom,S05-B05,"There was a brownout, and our lamp had no fuel.","Nagkaigwa ning brownout, kaya ang lampara nimi dai ning gas.",,"Nag brownout, tas Mai pa ning gas Yu patintihan namo",train,val
+S05-024,S05,School and Classroom,S05-B05,Then finish it during lunch break.,Buda tapuson mo an pag lunch break,,Di tapuson mo habang lunch break.,train,val
+S05-025,S05,School and Classroom,S05-B05,Submit your homework before the end of the day.,Ipasa mo su gibohon mo bago matapos aldaw,,Ipasa mo yung homework mo bago mag alas dose ning gabi,train,val
+S05-031,S05,School and Classroom,S05-B07,"Thank you, I really need help.","Salamat, Kaipo ko talaga ning tuwang",,"Mabalos, kaipuhan ko talaga ning tabang mo.",train,val
+S05-032,S05,School and Classroom,S05-B07,How did you do on the quiz?,Kamusta ka sa quiz?,,Igpainano mo yu quiz?,train,val
+S05-033,S05,School and Classroom,S05-B07,I only got two answers wrong.,Nakakuha lang ako ning duwang maling sagot.,,Dawha sana yu mali ko.,train,val
+S05-035,S05,School and Classroom,S05-B07,I failed the last quiz.,na bagsak ko yung last na quiz,,Bagsak ako sa nakaaging quiz.,train,val
+S05-051,S05,School and Classroom,S05-B11,Who is absent today?,Sisay ang wala ngunyan,,Sino yu absent ninto?,val,val
+S05-052,S05,School and Classroom,S05-B11,Maria is absent because she's sick.,absent si maria ta may namati,,Mai nagloog si Maria ta igakarudog siya.,val,val
+S05-053,S05,School and Classroom,S05-B11,Can someone bring her the homework?,Pwede bang idala niyo ang sainyang assignment?,,Ikan ba pwedeng magdara ning kiyang assignment?,val,val
+S05-055,S05,School and Classroom,S05-B11,Please line up before you go outside.,Pleae maglinya bago ka maghari paluwas.,,Maglinya nguna tabi bago magluwas.,val,val
+S06-061,S06,Health and the Clinic,S06-B13,Were you bitten by a dog?,na kagat ka ba ning ayam?,,Nakagat ka ning ayam?,val,val
+S06-063,S06,Health and the Clinic,S06-B13,You need an anti-rabies shot.,kaipo mo magpatudok ning anti rabies,,Kaipuhan mo magpatudok ning anti-rabies.,val,val
+S06-064,S06,Health and the Clinic,S06-B13,Where can I get an anti-rabies shot?,sain ako makapa tuldok ning anti rabies,,Siin ako makakuha ning pangtudok na anti-rabies?,val,val
+S06-065,S06,Health and the Clinic,S06-B13,The provincial hospital has anti-rabies vaccines.,Igwa ning anti-rabies sa provincial hospital,,Ikan bakuna laban sa rabies yung provincial hospital,val,val
+S06-071,S06,Health and the Clinic,S06-B15,Which tooth hurts?,Arin na tingo gakulog?,,Arin sa tingo mo yu gahapdos?,val,val
+S06-072,S06,Health and the Clinic,S06-B15,The tooth on the lower left side hurts.,Ang tingo sa baba na bandang wala makulog,,Yu tingo ko sa ibaba sa wala mahapdos.,val,val
+S06-073,S06,Health and the Clinic,S06-B15,You should see a dentist.,Dapat magpahiling ka sa dentista,,Kaipuhan mo magpatanaw sa dentista,val,val
+S06-074,S06,Health and the Clinic,S06-B15,Is there a dentist in town?,igwa ba ning dentist sa town,,Ikan dun dentista sa banwa?,val,val
+S06-075,S06,Health and the Clinic,S06-B15,There's a dentist near the plaza.,igwa jan ning dentist harani sa plaza,,Ikan ning dentista harani sa plaza.,val,val
+S07-041,S07,Fiesta and Celebrations,S07-B09,The fireworks are exciting for the children.,exciting para sa mga aki ang fireworks,,Nakaugma sa mga bata yu mga paputok.,train,val
+S07-042,S07,Fiesta and Celebrations,S07-B09,"Keep the dogs inside, they're scared of fireworks.","Ilaog mo sana ang mga ayam, takot sinda sa paputok.",,"Mai mo pagpaluwason yu mga ayam, takot sila sa paputok.",train,val
+S07-043,S07,Fiesta and Celebrations,S07-B09,Did you see the parade this morning?,Nahiling mo ba ang parada ngunyan na aga?,,Nakita mo yu parada nintong aga?,train,val
+S07-044,S07,Fiesta and Celebrations,S07-B09,The parade had very colorful costumes.,Makulay ang mga bado kaso nag parada,,Yu parada kadakor ning makukulay na costume.,train,val
+S07-045,S07,Fiesta and Celebrations,S07-B09,The students danced in the street.,nag sayaw ang mga studyante sa kalsada,,Gasayaw yu mga estudyante sa kalsada.,train,val
+S07-066,S07,Fiesta and Celebrations,S07-B14,Everyone squeeze in closer.,mag isug kamo,,Mag-usog gabos nganing dukot-dukot.,train,val
+S07-067,S07,Fiesta and Celebrations,S07-B14,"Smile, one, two, three.","Gulo, salo, duwa, tolo.",,"Magguro, sado, dawha, tatlo.",train,val
+S07-068,S07,Fiesta and Celebrations,S07-B14,"Let's take another one, my eyes were closed.","Makuha pa kita ning salo, ang sakong mga mata nakasarado.",,"Sado pa, nakasirado yu akong mga mata.",train,val
+S07-070,S07,Fiesta and Celebrations,S07-B14,Of course I'm coming.,syempre mapunta ako,,"Siyempre iso, mapunta ako.",train,val
+S07-076,S07,Fiesta and Celebrations,S07-B16,The men should wear a barong.,Ang mga lalaki dapat mag sul'ot ning barong.,,Yu mga laraki dapat na magsurot ning barong.,val,val
+S07-077,S07,Fiesta and Celebrations,S07-B16,I need to borrow a barong from my brother.,Kaipohan ko mag subri ning barong sa tugang ko,,Kaipuhan ko magsubri ning barong saakong pugtong laraki.,val,val
+S07-078,S07,Fiesta and Celebrations,S07-B16,How was Christmas at your house?,inano man ang Christmas sa harong mo?,,Inano man yu Pasko sainyong baray?,val,val
+S07-080,S07,Fiesta and Celebrations,S07-B16,We opened our gifts at midnight.,Ya buksan nimi su mga regalo pag nag madaling araw,,Ig-abrihan namo yu among mga regalo ning gitnang gabi.,val,val
+S07-091,S07,Fiesta and Celebrations,S07-B19,We prepare twelve round fruits for good luck.,ga prepara kami ning dose na hugis bilog na prutas pampa swerte,,Naghanda kami ning doseng bilog na prutas para sa swerte.,val,val
+S07-092,S07,Fiesta and Celebrations,S07-B19,Did you make any New Year's resolutions?,nakagibo ka ba ning new year resolution?,,Naggibo ka man ning New Year resolution?,val,val
+S07-094,S07,Fiesta and Celebrations,S07-B19,I said the same thing last year.,Tinalam ko man yan kang nakaaging taon.,,Tinaram ko na yan yung last year pa,val,val
+S07-095,S07,Fiesta and Celebrations,S07-B19,Celebrations bring the whole family together.,nagiging kumpleto ang gabos na pamilya pag igwang selebrasyon,,Pigaburunyog ning mga selebrasyon yang mga pamilya.,val,val
+S08-031,S08,"Travel by Ferry, Bus, and Plane",S08-B07,Let's sit on the upper deck.,Matukaw kita sa taas.,,Mauntad kita sa taas,train,val
+S08-032,S08,"Travel by Ferry, Bus, and Plane",S08-B07,The upper deck has a better view.,mas magayon ang view sa taas ning deck,,Mag magayon yu view sa upper deck.,train,val
+S08-033,S08,"Travel by Ferry, Bus, and Plane",S08-B07,I can see dolphins from here.,nakahiling ako ning mga dolphins uya,,Nakakita ako ning dolphins dito.,train,val
+S08-034,S08,"Travel by Ferry, Bus, and Plane",S08-B07,How many dolphins did you see?,Pilang dolphins ang nahiling mo?,,Pilang dolphins nakikita mo?,train,val
+S08-035,S08,"Travel by Ferry, Bus, and Plane",S08-B07,I saw at least five dolphins.,nakahiling ako ning dolphin mga lima,,Nakakita ako ning limang dolphins.,train,val
+S08-051,S08,"Travel by Ferry, Bus, and Plane",S08-B11,The bus stops twice for meals.,duwang beses ga tunong ang bus para magkaon,,Nagpunok ning dawhang beses yu bus para magkaon.,train,val
+S08-052,S08,"Travel by Ferry, Bus, and Plane",S08-B11,How many minutes is the stop?,pilang minuto ang pag tunong?,,Pilang minuto yu pagpunok?,train,val
+S08-054,S08,"Travel by Ferry, Bus, and Plane",S08-B11,"Don't be late, or the bus will leave without you.","Dai ka magpa late, ta ibayaan ka ning bus",,"Ayaw pagpamurhi, kundi mahari yu bus nawara ka.",train,val
+S08-055,S08,"Travel by Ferry, Bus, and Plane",S08-B11,"Excuse me, is this seat taken?","Excuse me, may nakatukaw na uya?",,"Tabi po, ikan gauntad dito?",train,val
+S08-056,S08,"Travel by Ferry, Bus, and Plane",S08-B12,"No, you can sit here.","dai, maka tukaw ka uya",,"Mai, pwede ka mag-untad dito.",val,val
+S08-057,S08,"Travel by Ferry, Bus, and Plane",S08-B12,Can you wake me up when we reach Quezon?,Pwede mo ba akong pukawan pag nakaabot na kita sa Quezon,,Pwedeng pukawan mo ako pag asa Quezon na kita?,val,val
+S08-058,S08,"Travel by Ferry, Bus, and Plane",S08-B12,"I'll wake you up, don't worry.","I-mata taka, dai Ka mag-gamo",,"Pupukawan ta ka, mai ka magamo.",val,val
+S08-059,S08,"Travel by Ferry, Bus, and Plane",S08-B12,Where are you from?,Sain ka hari,,Tagasiin ka?,val,val
+S08-060,S08,"Travel by Ferry, Bus, and Plane",S08-B12,"I'm from Virac, Catanduanes.","taga Virac, Catanduanes ako",,"Hari ako sa Virac, Catandunaes.",val,val
+S08-061,S08,"Travel by Ferry, Bus, and Plane",S08-B13,"I'm from Pandan, at the north end of the island.","Taga pandan ako, sa norteng dulo ning isla.",,"Hari akong Pandan, sa hilagang parte ning isla.",val,val
+S08-063,S08,"Travel by Ferry, Bus, and Plane",S08-B13,I'm going to visit my daughter.,Bibisitahon ko su aki kong babayi,,Bisitahon ko yu akong batang babayi.,val,val
+S08-064,S08,"Travel by Ferry, Bus, and Plane",S08-B13,I'm going there to look for a job.,Mapunta ako jan para maghanap ning trabaho,,Mapunta ako dun para maghanap ning trabaho.,val,val
+S08-086,S08,"Travel by Ferry, Bus, and Plane",S08-B18,The limit is only ten kilos.,Ang limit ten kilos sana,,Diyes kilos sana yu limit.,train,val
+S08-088,S08,"Travel by Ferry, Bus, and Plane",S08-B18,I'll move some things to my small bag.,Ilipat ko ang pilang gamit sa saday kong bag,,Ilipat ko yu iba kong gamit saakong kadaging bag.,train,val
+S08-089,S08,"Travel by Ferry, Bus, and Plane",S08-B18,Don't lose your boarding pass.,Dai mo pagwalaon ang boarding pass,,Mai ipagwara yang imong boarding pass.,train,val
+S08-090,S08,"Travel by Ferry, Bus, and Plane",S08-B18,Our flight was canceled because of bad weather.,Na kansel ang flight nimi pano kalain ang panahon.,,Mai na dagos yu among biyahe dahil sa bukong magayon yang panahon.,train,val
+S09-016,S09,Jobs and Work,S09-B04,What kind of job is he looking for?,Anong klaseng trabaho ang yahanap niya?,,Inanong trabaho yung iga hanap ba niya?,val,val
+S09-017,S09,Jobs and Work,S09-B04,He's looking for a job as a mechanic or in construction.,Gahanap siya ning trabaho bilang mekaniko o kaya konstraksyon,,"Gahanap siya trabaho, pwedeng mekaniko o konstraksyon.",val,val
+S09-018,S09,Jobs and Work,S09-B04,The new hotel and its restaurant are hiring workers.,Ang bagong hotel buda restaurant gahanap ning matrabaho.,,Yu bagong hotel buda restaurant kaipo nin partrabaho,val,val
+S09-019,S09,Jobs and Work,S09-B04,Where should he apply?,sain daw siya pwede mag apply?,,Siin kita ma-apply?,val,val
+S09-020,S09,Jobs and Work,S09-B04,He should bring his application to the hotel office.,Dalahon niya dapat su application niya sa hotel office.,,Dapat niyang darahon yu kiyang application sa hotel office.,val,val
+S09-021,S09,Jobs and Work,S09-B05,What documents does he need?,Anong documents ang kaipo niya,,Anong mga dokumento yu kaipuhan?,train,val
+S09-022,S09,Jobs and Work,S09-B05,He needs a resume and a barangay clearance.,kaipuhan nya ning resume buda barangay clearance,,Kaipuhan niya ning resume buda barangay clearance.,train,val
+S09-023,S09,Jobs and Work,S09-B05,He also needs a police clearance.,kaipuhan nya pati ning police clearance,,Kaipuhan man niya ning police clearance.,train,val
+S09-024,S09,Jobs and Work,S09-B05,Where can he get a police clearance?,Sain siya makakuha ning police clearance?,,Siin siya pwede magkuha ning police clearance?,train,val
+S09-025,S09,Jobs and Work,S09-B05,He can get one at the police station.,duman siya makakua sa campo,,Pwede siya magkuha sa police station.,train,val
+S09-031,S09,Jobs and Work,S09-B07,How did your interview go?,Kamusta ang interview mo,,Inano man yu interbyu mo?,val,val
+S09-034,S09,Jobs and Work,S09-B07,What did you tell them?,Ano ang tinalam mo sainda?,,anong tig taram mo sakila?,val,val
+S09-056,S09,Jobs and Work,S09-B12,My salary is late this month.,Ang sahod ko late ngunyan na bulan.,,Murhi sahod ko nintong buran,train,val
+S09-057,S09,Jobs and Work,S09-B12,I need to borrow money until payday.,Kaipo ko magsubri ning imo hanggang aldaw ning bayadan.,,Kaipuhan ko magsubri ning kwarta hanggang barayadan.,train,val
+S09-059,S09,Jobs and Work,S09-B12,I'll pay you back on Friday.,Bayadan ko ika pabalik ngunyan na biyernes.,,Bayadan ta ka sa Biyernes.,train,val
+S09-060,S09,Jobs and Work,S09-B12,I'm thinking of quitting my job.,ga isip ako na mag quit sa trabaho ko,,Gaisip ako na mahari na saakong trabaho,train,val
+S09-087,S09,Jobs and Work,S09-B18,I'm working from home now.,work from home ako ngunyan,,Gatrabaho ako sa baray ninto.,train,val
+S09-088,S09,Jobs and Work,S09-B18,What do you do from home?,ano man ang yagibo mo sa harong?,,Anoha igagibo mo sa baray?,train,val
+S09-089,S09,Jobs and Work,S09-B18,I teach English online to foreign students.,Gatutulo ako ning English online sa foreign students.,,Gahuno ako ning English online sa mga estudyante sa ibang bansa.,train,val
+S09-090,S09,Jobs and Work,S09-B18,Is the internet here fast enough?,sapat na ba ang kusog ning internet uya?,,Maispid man yu internet dito?,train,val
+S10-041,S10,Barangay and Community,S10-B09,The garbage truck comes every Tuesday.,ang truck ning basura gaabot kada martes,,Gapunta yu garbage truck kada Martes.,train,val
+S10-043,S10,Barangay and Community,S10-B09,Call the barangay office and report it.,mag apod ka ning barangay office buda i report mo,,Buran mo yu barangay office buda i-report mo.,train,val
+S10-045,S10,Barangay and Community,S10-B09,Two tanods are on duty every night.,Kada banggi ang duwang tanod naka duty,,Gurgabi naka duti pirmi yung dawhang tanod,train,val
+S10-071,S10,Barangay and Community,S10-B15,A carpenter will fix the roof of the basketball court.,Trabahador ang ma ayos ning bubong sa basketball court.,,Yu karpentero yu maayos ning atop ning basketball court.,val,val
+S10-072,S10,Barangay and Community,S10-B15,The youth council is raising money for it.,Ang mga youth council gatuwang para maka pondo,,Yu konseho nin mga kabataan gakaipo nin kwarta,val,val
+S10-073,S10,Barangay and Community,S10-B15,How are they raising the money?,pano ba sinda ga ipon ning imo?,,Painano nila pigapagrabi yu kwarta?,val,val
+S10-074,S10,Barangay and Community,S10-B15,They are holding a dance contest.,Gaganap sinda ning dance contest.,,Gakupot sila ning dance contest.,val,val
+S10-075,S10,Barangay and Community,S10-B15,Each team has to pay an entry fee.,Lambang team kaipohan magbayad ning entry fee,,Kada team mabayad para sa pagloog,val,val
+S10-076,S10,Barangay and Community,S10-B16,The winning team gets a cash prize.,Ang gana na team makakakuha ning pera na papremyo.,,Yung mangganag grupo makakuha ning premyong kwarta,val,val
+S10-077,S10,Barangay and Community,S10-B16,Are you joining the dance contest?,Mabali ka sa dance contest?,,Masado ka sa dance contest?,val,val
+S10-078,S10,Barangay and Community,S10-B16,I'm joining with my friends from our street.,maiba ako sa mga barkada ko na taga samo,,Masado ako kaiba yu akong mga barkada sa kalsada.,val,val
+S10-079,S10,Barangay and Community,S10-B16,We practice every night after dinner.,ga practice kami kaga banggi after dinner,,Gaensayo kami kada gabi pakapanghapon.,val,val
+S10-080,S10,Barangay and Community,S10-B16,Our neighbors complain about the noise.,ga reklamo ang mga kapit bahay ta sa ribok,,Gareklamo na yu among mga kataraning sa baray dahil sa libok.,val,val
+ADD26-0031,ADD26,New 700 sentences,ADD26-B007,Hard work leads to success.,An matiyagang pagtrabaho nagdara sa kapangganahan.,,Yang pagpursigi iso yang susi nganing maging mapanggana ka sa buhay.,train,val
+ADD26-0032,ADD26,New 700 sentences,ADD26-B007,This is our final translation corpus project.,Ini an satuyang huling proyekto sa pagsasalin.,,Hanto yu atong huring project manungod sa translation corpus.,train,val
+ADD26-0033,ADD26,New 700 sentences,ADD26-B007,Where did you buy this shirt?,Sain mo binakal ang badong ini?,,Siin mo man binakar tong bado?,train,val
+ADD26-0034,ADD26,New 700 sentences,ADD26-B007,I bought it at the local mall.,Binakal ko ini sa mall sa mall.,,Binakar ko to sa mall sa banwa.,train,val
+ADD26-0035,ADD26,New 700 sentences,ADD26-B007,Do you like reading books?,Gusto mo magbasa nin mga libro?,,Mahilig ka magbasa ning mga libro?,train,val
+ADD26-0131,ADD26,New 700 sentences,ADD26-B027,We worked hard on this dataset.,Nagtrabaho kami nin marhay sa dataset na ini.,,Trinabahuhan namo ning turtor tong dataset.,train,val
+ADD26-0132,ADD26,New 700 sentences,ADD26-B027,Thank you for your continued support.,Mabalos sa saimong padagos na suporta.,,Mabalos saimong padagos na pagsuporta.,train,val
+ADD26-0134,ADD26,New 700 sentences,ADD26-B027,You're a useless companion.,Dai kang pakinabang na tawo.,,Mai kang kamutangan na kaibahan.,train,val
+ADD26-0135,ADD26,New 700 sentences,ADD26-B027,I dont understand you.,Dai ta ka nasabutan.,,Mai ta ka nanuman.,train,val
+ADD26-0171,ADD26,New 700 sentences,ADD26-B035,Silence must be observed inside.,Kinakaipuhan an katahimikan sa laog.,,Dapat panatilihon yang katrangkiluhan sa loog.,train,val
+ADD26-0172,ADD26,New 700 sentences,ADD26-B035,Turn off your mobile phone's ringer.,Saradohon an tunog kan saimong cellphone.,,Partukon mo yang tunog ning ring ning imong selpon.,train,val
+ADD26-0173,ADD26,New 700 sentences,ADD26-B035,Put the books back on the shelf.,Lagayon mo an mga libro sa estante.,,Ibarik mo yung mga libro sa estante.,train,val
+ADD26-0174,ADD26,New 700 sentences,ADD26-B035,Do not write on the pages.,Dai magsurat sa mga pahina kan libro.,,Mai mo pagsuratan yang mga pahina.,train,val
+ADD26-0175,ADD26,New 700 sentences,ADD26-B035,Handle the old manuscripts carefully.,Ingatan an pagkapot sa mga lumang dokumento.,,Ingatan mo yang pagkupot sa mga lumang dokumento.,train,val
+ADD26-0191,ADD26,New 700 sentences,ADD26-B039,Store the medicine in a dry place.,Taguon an bulong sa dugang na lugar.,,Itago yang burong sa dugang na lugar.,train,val
+ADD26-0192,ADD26,New 700 sentences,ADD26-B039,Keep medicines away from children.,Halayuon an mga bulong sa mga aki.,,Iharayo mo yang mga burong sa mga bata.,train,val
+ADD26-0193,ADD26,New 700 sentences,ADD26-B039,Check the expiration date carefully.,Hilingon nin marhay an petsa kan expiration.,,Kitaon mo ning turtor yang expiration date.,train,val
+ADD26-0194,ADD26,New 700 sentences,ADD26-B039,Drink water with your pill.,Mag-inom nin tubig kasabay kan saimong bulong.,,Sabayan mo ning pag-inom ning tubig yang burong.,train,val
+ADD26-0195,ADD26,New 700 sentences,ADD26-B039,"Get well soon, my friend.","Magpaayad ka dretso, sakong barkada.",,"Magpadiyag ka, akong barkada.",train,val
+ADD26-0231,ADD26,New 700 sentences,ADD26-B047,Do you think our review helped?,Sa tingin mo nakatuwang so ni-review ta?,,Sa tingin mo nakatabang yung pagreview ta?,train,val
+ADD26-0232,ADD26,New 700 sentences,ADD26-B047,"Yes, but the exam was unexpected.","Iyo, pero bakong alog kaito na exam ang yaasahan ko.",,"Oho, pero mai ko igaasahan yung exam.",train,val
+ADD26-0233,ADD26,New 700 sentences,ADD26-B047,How about our other two subjects?,Pano man lugod so duwang subject?,,Una yu ibang dawhang subjects?,train,val
+ADD26-0234,ADD26,New 700 sentences,ADD26-B047,"Thankfully, our results were okay.",Mayad man ta okay man yung mga resulta ta.,,Madyag man ta ayos yung mga resulta.,train,val
+ADD26-0235,ADD26,New 700 sentences,ADD26-B047,I'm glad we passed the remedial.,Naogma ako na napasa ta so remedial.,,Naugma ako na napasa nato yung remedial.,train,val
+ADD26-0241,ADD26,New 700 sentences,ADD26-B049,Do you remember how hard we studied?,Nagilumduman mo kung painano kita nag-adal ning tultol?,,Nagilumduman mo kung inano kita nag-adar ning turtor?,train,val
+ADD26-0242,ADD26,New 700 sentences,ADD26-B049,"Yes, we barely had enough sleep.","Iyo, halos dai na kita gakalatulog.",,"Oho, haros mai na kita magkaturog.",train,val
+ADD26-0243,ADD26,New 700 sentences,ADD26-B049,I was nervous during the exam.,Grabi ang nerbyos ko habang ga-exam,,Grabing nerbyos ko habang ga-exam.,train,val
+ADD26-0244,ADD26,New 700 sentences,ADD26-B049,"Same, I almost forgot everything.","Iyo man ako, halos maringwan ko na gabos.",,"Iso man ako, diyabos ko malimtan gabos.",train,val
+ADD26-0245,ADD26,New 700 sentences,ADD26-B049,Did you expect that low score?,Iga-asahan mo na na hababa score mo?,,Ig-asahan mo na yun na hababang score?,train,val
+ADD26-0446,ADD26,New 700 sentences,ADD26-B090,Stay hydrated during the cemetery visit.,Mag-inom ni tubig habang nasa sementeryo.,,Mag-hydrate ka habang gabisita sa kamposanto.,train,val
+ADD26-0447,ADD26,New 700 sentences,ADD26-B090,Let's sit on the bench under the shade.,Matukaw kita bangkô sa ilalom kan lilim.,,Mauntad kita sa bangko na asa limpoy.,train,val
+ADD26-0448,ADD26,New 700 sentences,ADD26-B090,My feet hurt from walking too much.,Ang kulog nin bitis ko sa kakalakaw.,,Naghapdos yu akong siki sa papanawpanaw.,train,val
+ADD26-0449,ADD26,New 700 sentences,ADD26-B090,We walked through almost the entire cemetery.,Halos nalakaw an enterong sementeryo.,,Haros entirong kamposanto pinanaw ta.,train,val
+ADD26-0450,ADD26,New 700 sentences,ADD26-B090,Rest for a few minutes before we leave.,Magpahingalo muna nin diit na minuto bago kita mahari.,,Pagdiskanso nguna ning dwaging oras bago kita maghari.,train,val
+ADD26-0496,ADD26,New 700 sentences,ADD26-B100,We use charcoal for cooking.,Nagagamit kami nin uring sa pagluto.,,Gagamit kami ning uring sa pagluto.,train,val
+ADD26-0497,ADD26,New 700 sentences,ADD26-B100,He touched his chin.,Kinaptan nya an saiyang kuuku.,,Kinuptanan niya yu kiyang kuku.,train,val
+ADD26-0498,ADD26,New 700 sentences,ADD26-B100,The pillow is filled with cotton.,Puno nin gapas an ulunan.,,Puno ning gapas yu urunan.,train,val
+ADD26-0499,ADD26,New 700 sentences,ADD26-B100,Count the money carefully.,Bilangon mo nin maray an kwarta.,,Bilanga nguna yu kwarta ning turtor.,train,val
+ADD26-0500,ADD26,New 700 sentences,ADD26-B100,The black crow is flying.,Galayog an itom na uwak.,,Galayog yung itom na uwak.,train,val
+ADD26-0501,ADD26,New 700 sentences,ADD26-B101,The plant is already dead.,Gadan na an tinanom.,,Tigbak na yu masitas.,train,val
+ADD26-0502,ADD26,New 700 sentences,ADD26-B101,The table is covered in dust.,Puno nin tap-ug an lamesa.,,Puno ning alikabok yu lamesa.,train,val
+ADD26-0503,ADD26,New 700 sentences,ADD26-B101,We felt a strong earthquake.,Nakamati kami nin makusog na rinog.,,Namati namo yu makusog na linog.,train,val
+ADD26-0504,ADD26,New 700 sentences,ADD26-B101,The fisherman caught a long eel in the sea.,Nakadakop an parasila nin halabang kasili sa dagat.,,Nakakuha yu mga parlawod ning harangkaw na kasili sa dagat.,train,val
+ADD26-0505,ADD26,New 700 sentences,ADD26-B101,She bought eight pieces of bread.,Nagbakal sya nin walu na tinapay.,,Nagbakar siya ning warong pidasong tinapay.,train,val
+ADD26-0516,ADD26,New 700 sentences,ADD26-B104,She has lice in her hair.,May kutu sya sa saiyang buhok.,,Ikan siya kuto sakiyang buhok.,train,val
+ADD26-0517,ADD26,New 700 sentences,ADD26-B104,I did not want to lose my wallet.,Dai ko gustong mawala an sakong pitaka.,,Mai ko man ginusto na mawara yu akong wallet.,train,val
+ADD26-0518,ADD26,New 700 sentences,ADD26-B104,The monkey is climbing the tree.,Gasakat sa kahoy an ukay.,,Gasakat yu ukay sa puno.,train,val
+ADD26-0519,ADD26,New 700 sentences,ADD26-B104,Close your mouth when you chew food.,Isara mo an saimong kimut pag-gakaon.,,Isira mo yang kimot mo pagakaon ka.,train,val
+ADD26-0520,ADD26,New 700 sentences,ADD26-B104,She has nine mangoes.,Igwa sya nin syam na mangga.,,Ikan siya siyam na mangga.,train,val
+ADD26-0526,ADD26,New 700 sentences,ADD26-B106,Rattan is used to make strong baskets.,Pigagamit an nawi sa paggibo nin matibay na basket.,,Igagamit yang rattan sa paggibo ning matibay na basket.,train,val
+ADD26-0527,ADD26,New 700 sentences,ADD26-B106,Please repeat the story again.,Paki-otro man tabi an istorya.,,Pakiutro man tabi yu istorya.,train,val
+ADD26-0528,ADD26,New 700 sentences,ADD26-B106,The dog likes to run in the park.,Gusto kan ayam na magdalagan sa parke.,,Gusto ning ayam na magdaragan sa park.,train,val
+ADD26-0529,ADD26,New 700 sentences,ADD26-B106,She needs a massage.,Kaipuhan nya nin mahilut.,,Kaipuhan niya ning masahe.,train,val
+ADD26-0530,ADD26,New 700 sentences,ADD26-B106,What did you say?,Ano an saimong sinabi?,,Ano yu pigtaram mo?,train,val
+ADD26-0566,ADD26,New 700 sentences,ADD26-B114,Show me your tongue.,Ipahiling mo sa ako an saimong dila.,,Ipakita mo saako yu dila mo.,train,val
+ADD26-0567,ADD26,New 700 sentences,ADD26-B114,She gave him twenty pesos.,Nagtao sya sa saiya nin benti na pesos.,,Tinawan niya ako ning baynte pesos.,train,val
+ADD26-0568,ADD26,New 700 sentences,ADD26-B114,I have two brothers.,Igwa akong duwa na tugang na lalaki.,,Ikan ako dawhang pugtong laraki.,train,val
+ADD26-0569,ADD26,New 700 sentences,ADD26-B114,The blood flows through the veins.,Nagaagos an dugo sa mga ugat.,,Gadaloy yu dugo sa mga ugat.,train,val
+ADD26-0570,ADD26,New 700 sentences,ADD26-B114,She/He wants to vomit.,Gusto nyang mag-suka.,,Tipasuka siya.,train,val
+ADD26-0576,ADD26,New 700 sentences,ADD26-B116,She became a young widow.,Naging salong balu sya.,,Bata pa siya nabaro.,train,val
+ADD26-0577,ADD26,New 700 sentences,ADD26-B116,Wipe the chair with a cloth.,Pahida an tukawan gamit an bado.,,Punasi yu untadan ning bado.,train,val
+ADD26-0578,ADD26,New 700 sentences,ADD26-B116,Choose your words carefully.,Pilia an saimong tatalamon nin marhay.,,Pilion mo ning turtor yu mga tataramon na itaram mo.,train,val
+ADD26-0579,ADD26,New 700 sentences,ADD26-B116,An earthworm crawled out of the soil.,Naglakaw an wati sa daga.,,Nagkamang sa labo yu urod.,train,val
+ADD26-0580,ADD26,New 700 sentences,ADD26-B116,A year has twelve months.,Igwang dose na bulan sa salong taon.,,Ikan ning doseng buran yang sadong taon.,train,val
+ADD26-0656,ADD26,New 700 sentences,ADD26-B132,Children loved to run barefoot on the grass.,Gustong-gusto kan mga aki an mag dalagan nin daing sapatos sa bitis.,,Gustong-gusto ning mga bata na magdaragan ning nakasiki sa damuhan.,train,val
+ADD26-0657,ADD26,New 700 sentences,ADD26-B132,We built small mud houses in the yard.,Gagibo kami nin mga saday na halong na dugi sa natad.,,Naggibo kami ning mga kagdaging lupak na baray sa bakuran.,train,val
+ADD26-0658,ADD26,New 700 sentences,ADD26-B132,I used to climb the big mango tree every afternoon.,Gasakat kami kaidto sa dakulang puno nin mangga kada hapon.,,Ninyon gasakat kami ning kagsarig na puno ning mangga kada hapon.,train,val
+ADD26-0659,ADD26,New 700 sentences,ADD26-B132,We flew paper kites in the windy sky.,Gapalayog kami nin papel na saranggola sa may hangin sa kalangitan.,,Gapalayog kami ning mga papel na bulador sa mahangin na kalangitan.,train,val
+ADD26-0660,ADD26,New 700 sentences,ADD26-B132,We played with glass marbles on the ground.,Gakawat kami kaidto nin jolen sa daga.,,Gapaninyaw kami ning jolen sa sarog.,train,val
+ADD26-0671,ADD26,New 700 sentences,ADD26-B135,We cried when school ended for summer break.,Nag-hibi kami kan natapos na an klase para sa bakasyon.,,Nakakaiyak kami pag natapos na yu klase para magbakasyon.,train,val
+ADD26-0672,ADD26,New 700 sentences,ADD26-B135,Summer days felt long and full of adventures.,An mga aldaw kan tag-init awat asin puno nin mga pagbiyahe.,,Huray yung summer buda puno ning pakikipagsapalaran.,train,val
+ADD26-0673,ADD26,New 700 sentences,ADD26-B135,We caught tiny fish in the clear creek.,Nakadakop kami nin saday na sila sa malinig na sapa.,,Nakakuha kami ning kadaging isda sa malinig na sapa.,train,val
+ADD26-0674,ADD26,New 700 sentences,ADD26-B135,Watching fireflies at night felt like magic.,An paghiling nin alitaptap sa banggi may kakaibang milagro.,,Yung pagmamasid sa mga alitaptap sa gabi baga magic.,train,val
+ADD26-0675,ADD26,New 700 sentences,ADD26-B135,Drinking fresh coconut water quenched our thirst.,Hinahari kan samong paha an pag-inom nin sariwang sabaw nin tipong.,,Igahari yan imong uhaw ning pag-inom ning sariwang sabaw ning butong.,train,val
+ADD26-0691,ADD26,New 700 sentences,ADD26-B139,A strong typhoon is approaching our island.,Igwang makusog na bagyo na matama sa satong isla.,,Ikan makusog na bagyo na papaloog saatong isla.,train,val
+ADD26-0692,ADD26,New 700 sentences,ADD26-B139,Heavy rains caused flooding in the low streets.,An makusog na ulan nagdadala nin baha sa mga hababang kalsada.,,Yang makusog na uran gakawsa ning pagbaha sa mga hababang kalsada.,train,val
+ADD26-0693,ADD26,New 700 sentences,ADD26-B139,Strong winds damaged the roofs of many houses.,Nauyag kan makusog na hangin an mga atop kan dakol na halong.,,Nauyag ning makusog na hangin yu mga bubong ning mga baray.,train,val
+ADD26-0694,ADD26,New 700 sentences,ADD26-B139,High ocean waves crashed against the shore.,Naghampas an mga halangkaw na alon sa baybayon.,,Garapado sa baybayon yang makukusog na suoy.,train,val
+ADD26-0695,ADD26,New 700 sentences,ADD26-B139,The weather bureau raised the typhoon signal warning.,Itinaas kan opisina kan panahon an signal kan bagyo.,,Initaas ning opisina ning panahon yung signal ning bagyo.,train,val
+ADD26-0696,ADD26,New 700 sentences,ADD26-B140,Store enough clean drinking water inside your home.,Magtago nin sapat na malinig na tubig na mainum sa laog kan halong.,,Mag-imbak ning sapat na malinig na inumon na tubig sa loog ning imong baray.,train,val
+ADD26-0697,ADD26,New 700 sentences,ADD26-B140,Large trees fell down because of fierce winds.,Nagtuwad na an mga dakulang puno dahil sa makusog na hangin.,,Nanggakaturumba yung kagsarig na puno dahil sa makusog na hangin.,train,val
+ADD26-0698,ADD26,New 700 sentences,ADD26-B140,Bring your pet animals inside for safety.,Dalhon sa laog nin halong an saimong mga alagang hayop para sa kaligtasan.,,Iloog mo yu imong mga alaga para sakilang kaligtasan.,train,val
+ADD26-0699,ADD26,New 700 sentences,ADD26-B140,The river water level is rising quickly.,Madari na nag-iitaas an tubig sa salug.,,Madari na gaitaas yu tubig.,train,val
+ADD26-0700,ADD26,New 700 sentences,ADD26-B140,Prepare non-perishable canned food for the family.,Magprepara nin mga delata na pagkaon para sa pamilya.,,Magpreparar ning mga delatang pagkaon para sa pamilya.,train,val

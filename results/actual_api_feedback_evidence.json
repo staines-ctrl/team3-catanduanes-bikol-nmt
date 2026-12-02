@@ -1,0 +1,37 @@
+{
+  "captured_utc": "2026-12-02T05:55:24.285533+00:00",
+  "health": {
+    "status": "ready",
+    "adapter_loaded": true
+  },
+  "translation_request": {
+    "source_text": "Sain ka mapaduman ngunyan?",
+    "source_lang": "bcl_South",
+    "target_lang": "bcl_North"
+  },
+  "translation_response": {
+    "source_lang": "bcl_South",
+    "target_lang": "bcl_North",
+    "source_text": "Sain ka mapaduman ngunyan?",
+    "translated_text": "Siin ka mapaduman ninto?",
+    "confidence_score": null,
+    "inference_latency_ms": 497.78
+  },
+  "feedback_api_response": {
+    "saved": true,
+    "feedback_id": 1
+  },
+  "latency_samples_ms": [
+    256.68,
+    316.5,
+    267.56,
+    273.56,
+    311.83
+  ],
+  "latency_mean_ms": 285.226,
+  "latency_median_ms": 273.56,
+  "within_300ms_target": true,
+  "hardware_environment": "Windows-11-10.0.26300-SP0",
+  "db_file_found": true,
+  "db_verified": true
+}

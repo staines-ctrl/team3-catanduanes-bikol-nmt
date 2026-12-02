@@ -1,0 +1,19 @@
+{
+  "total_rows": 1690,
+  "splits": {
+    "train": 1490,
+    "val": 100,
+    "test": 100
+  },
+  "rules": 100,
+  "applied_rules": 21,
+  "review_required_rules": 79,
+  "replacements": 12,
+  "changed_cells": 12,
+  "pairs": {
+    "train": 2754,
+    "val": 172,
+    "test": 174
+  },
+  "validation_test_unchanged": true
+}

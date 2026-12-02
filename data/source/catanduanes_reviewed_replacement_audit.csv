@@ -1,0 +1,13 @@
+﻿ID,Split,Dialect,Column,Original,Revised,Variant,Preferred,Count
+S01-083,train,Virac,Virac 1,bakalon ta sana yung kaipohan ta,bakalon ta sana yung kaipuhan ta,kaipohan,kaipuhan,1
+S02-070,train,Virac,Virac 1,Kaipohan ninda magdakula muna,Kaipuhan ninda magdakula muna,kaipohan,kaipuhan,1
+S03-064,train,Virac,Virac 1,tapos kaipohan ta mag kuha ning tubig sa balon,tapos kaipuhan ta mag kuha ning tubig sa balon,kaipohan,kaipuhan,1
+S05-077,train,Virac,Virac 1,Kaipohan ta magbuo ning study group,Kaipuhan ta magbuo ning study group,kaipohan,kaipuhan,1
+S07-020,train,Virac,Virac 1,Dai mo kaipohan ning imbitasyon pag ma fiesta,Dai mo kaipuhan ning imbitasyon pag ma fiesta,kaipohan,kaipuhan,1
+S09-022,train,Virac,Virac 1,kaipohan nya ning resume buda barangay clearance,kaipuhan nya ning resume buda barangay clearance,kaipohan,kaipuhan,1
+S09-023,train,Virac,Virac 1,kaipohan nya pati ning police clearance,kaipuhan nya pati ning police clearance,kaipohan,kaipuhan,1
+ADD26-0403,train,Virac,Virac 1,"Sa wakas, makapahingalo naman kita puon nin October 29 to 31.","Sa wakas, makapahingalo naman kita poon nin October 29 to 31.",puon,poon,1
+ADD26-0679,train,Virac,Virac 1,An mga alaala kan puon kaso pagka-aki ako gatao nin ngirit sa panduk ko.,An mga alaala kan poon kaso pagka-aki ako gatao nin ngirit sa panduk ko.,puon,poon,1
+ADD26-0095,train,Pandan,Pandan 1,Grabeng harat ba ninyan?,Grabing harat ba ninyan?,grabeng,grabing,1
+ADD26-0068,train,Pandan,Pandan 1,Puno ning plastik na basura yang kadagatan.,Puno ning plastic na basura yang kadagatan.,plastik,plastic,1
+ADD26-0631,train,Pandan,Pandan 1,Ayaw paghubon ning maski anuha sa pungko.,Ayaw paghubon ning maski anoha sa pungko.,anuha,anoha,1

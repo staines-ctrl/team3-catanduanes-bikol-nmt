@@ -1,0 +1,29 @@
+{
+  "pandan->virac": {
+    "n": 229,
+    "BLEU": 16.0209,
+    "chrFpp": 45.0703,
+    "TER": 68.1505,
+    "EOS_pct": 100.0,
+    "copy_pct": 4.37,
+    "hitcap_pct": 0.0
+  },
+  "virac->pandan": {
+    "n": 229,
+    "BLEU": 22.6681,
+    "chrFpp": 48.5402,
+    "TER": 61.9987,
+    "EOS_pct": 100.0,
+    "copy_pct": 3.49,
+    "hitcap_pct": 0.0
+  },
+  "ALL": {
+    "n": 458,
+    "BLEU": 19.406,
+    "chrFpp": 46.8118,
+    "TER": 65.1476,
+    "EOS_pct": 100.0,
+    "copy_pct": 3.93,
+    "hitcap_pct": 0.0
+  }
+}

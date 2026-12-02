@@ -1,0 +1,4 @@
+﻿ID,Split,Column,Before,After,Change
+S03-028,train,Virac 1,ga produce ning kadakol na abaca  ang cantanduanes,ga produce ning kadakol na abaca ang cantanduanes,Unicode/whitespace normalization
+S04-044,train,Virac 1,ang  grandparents mo ga istar ba kaiba mo?,ang grandparents mo ga istar ba kaiba mo?,Unicode/whitespace normalization
+S08-025,train,Virac 1,Mag linya kamo kaiba ang nakahanda  niyong tickets,Mag linya kamo kaiba ang nakahanda niyong tickets,Unicode/whitespace normalization

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Catanduanes Translator</title><style>
+:root{font:16px system-ui,-apple-system,Segoe UI,sans-serif;color:#182335;background:#f8fafd}*{box-sizing:border-box}
+body{margin:0}.top{background:#fff;border-bottom:1px solid #e0e6ef;padding:18px max(20px,calc((100vw - 1080px)/2))}
+h1{font-size:22px;margin:0;color:#1765ce}.sub{font-size:13px;color:#617184;margin-top:5px}main{max-width:1080px;margin:38px auto;padding:0 20px}
+.bar{display:flex;gap:12px;align-items:center;justify-content:center;margin-bottom:14px}
+select,button,textarea{font:inherit}select{background:white;border:1px solid #d0d9e5;border-radius:9px;padding:11px;flex:1;max-width:400px}
+button{border-radius:8px;border:1px solid #cbd7e8;background:#fff;padding:10px 15px;cursor:pointer}button:hover{background:#edf4ff}
+.panels{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:#d9e2ed;border:1px solid #d9e2ed;border-radius:13px;overflow:hidden;min-height:290px}
+.panel{background:#fff;padding:18px;display:flex;flex-direction:column}.panel h2{font-size:13px;color:#6c7a89;font-weight:600;margin:0 0 12px}textarea{border:0;resize:vertical;outline:none;min-height:185px;width:100%;color:#1b2b44;font-size:19px;line-height:1.55;background:transparent}
+#output{min-height:185px;white-space:pre-wrap;overflow-wrap:anywhere;font-size:19px;line-height:1.55;color:#202c40}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:8px;border-top:1px solid #e7edf5;padding-top:12px}
+.small{font-size:12px;color:#69788a}#status{color:#526f9c}#feedback{margin:24px 0;background:white;border:1px solid #e1e8f1;border-radius:12px;padding:18px;max-width:650px}#feedback h3{margin:0 0 8px;font-size:15px}
+#suggestion{width:100%;padding:9px;border:1px solid #d0d9e5;border-radius:8px;margin:8px 0}a{color:#1765ce}
+@media(max-width:650px){.panels{grid-template-columns:1fr}.bar{flex-wrap:wrap}select{min-width:120px}.top{padding:16px 20px}}
+</style></head><body>
+<header class="top"><h1>Catanduanes Translator</h1><div class="sub">Virac ↔ Pandan — ByT5 direct-translation model (English directions not validated)</div></header>
+<main><div class="bar"><select aria-label="Source language" id="sourceLang"><option value="bcl_South">Virac</option><option value="bcl_North">Pandan</option></select><button id="swap" aria-label="Swap languages" title="Swap languages">⇄</button><select aria-label="Target language" id="targetLang"><option value="bcl_North">Pandan</option><option value="bcl_South">Virac</option></select></div>
+<div class="panels"><section class="panel"><h2>Enter text</h2><textarea id="input" maxlength="2000" placeholder="Type to translate..." aria-label="Source text"></textarea><div class="foot"><span class="small" id="count">0 / 2000 characters</span><button id="clear">Clear</button></div></section><section class="panel"><h2>Translation</h2><div id="output" aria-live="polite"></div><div class="foot"><span id="status" class="small">Ready</span><button id="copy">Copy</button></div></section></div>
+<section id="feedback"><h3>Report inaccurate translation</h3><div class="small">Feedback is stored locally in SQLite. Avoid entering private information.</div><input id="suggestion" placeholder="Optional: suggest a better translation"><button id="report">Report Inaccurate Translation</button><span class="small" id="feedbackStatus" aria-live="polite"></span></section>
+<p class="small">Experimental translations may be incorrect. Reported confidence is unavailable because the model has not been calibrated.</p></main>
+<script>
+const $=id=>document.getElementById(id);let pending=null,nonce=0,lastTranslation='';
+const src=$('sourceLang'),tgt=$('targetLang'),input=$('input'),output=$('output');
+async function translate(){const id=++nonce;const text=input.value.trim();if(!text){output.textContent='';lastTranslation='';$('status').textContent='Ready';return;}
+$('status').textContent='Translating…';try{const response=await fetch('/api/v1/translate',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({source_text:text,source_lang:src.value,target_lang:tgt.value})});const data=await response.json();if(id!==nonce)return;if(!response.ok)throw new Error(data.detail||'Translation failed');output.textContent=data.translated_text;lastTranslation=data.translated_text;$('status').textContent=`${data.inference_latency_ms} ms (model inference)`;}catch(e){if(id!==nonce)return;output.textContent='';$('status').textContent=`Error: ${e.message}`;}}
+function schedule(){nonce++;clearTimeout(pending);$('count').textContent=`${input.value.length} / 2000 characters`;pending=setTimeout(translate,850)}
+input.addEventListener('input',schedule);[src,tgt].forEach(x=>x.addEventListener('change',schedule));
+$('swap').onclick=()=>{[src.value,tgt.value]=[tgt.value,src.value];schedule()};$('clear').onclick=()=>{input.value='';schedule()};
+$('copy').onclick=async()=>{if(lastTranslation)await navigator.clipboard.writeText(lastTranslation)};
+$('report').onclick=async()=>{if(!input.value.trim()||!lastTranslation){$('feedbackStatus').textContent=' Translate a sentence first.';return;}try{const r=await fetch('/api/v1/feedback',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({source_text:input.value,translated_text:lastTranslation,source_lang:src.value,target_lang:tgt.value,issue_type:'inaccurate',suggested_translation:$('suggestion').value||null})});if(!r.ok)throw Error('Save failed');$('feedbackStatus').textContent=' Feedback saved locally.';}catch(e){$('feedbackStatus').textContent=` ${e.message}`}};
+</script></body></html>

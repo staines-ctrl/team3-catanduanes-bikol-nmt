@@ -1,0 +1,4 @@
+bucket,input_byt5_tokens,num_runs,mean_ms,median_ms,min_ms,max_ms,under_300ms,hardware,model_loading_included
+short,42,5,515.76,516.37,494.58,531.46,False,cuda,False
+medium,82,5,596.58,637.35,519.35,649.03,False,cuda,False
+long,170,5,537.83,533.18,491.67,592.84,False,cuda,False

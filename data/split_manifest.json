@@ -1,0 +1,56 @@
+{
+  "seed": 42,
+  "original_rows": 1690,
+  "complete_before_quality_exclusions": 1546,
+  "flagged_IDs_excluded": [
+    "ADD26-0133",
+    "S01-004",
+    "S01-056",
+    "S01-090",
+    "S02-016",
+    "S03-073",
+    "S03-083",
+    "S04-052",
+    "S06-088",
+    "S07-017",
+    "S07-049",
+    "S08-077",
+    "S09-027",
+    "S10-009",
+    "S10-017"
+  ],
+  "aligned_after_exclusions": 1531,
+  "grouping_column": "Block",
+  "split_counts": {
+    "train": 1072,
+    "val": 230,
+    "test": 229
+  },
+  "split_percentages": {
+    "train": 70.0196,
+    "val": 15.0229,
+    "test": 14.9575
+  },
+  "direct_rows": {
+    "train": 2144,
+    "val": 460,
+    "test": 458
+  },
+  "original_old_test_IDs_preserved": 86,
+  "original_old_validation_IDs_preserved": 86,
+  "old_test_direct_rows": 174,
+  "no_shared_ID_or_Block": true,
+  "sha256": {
+    "reviewed_standardized_original.csv": "9ecafafcce824a5d4fb7747507176b40c43c4e90ee5b1e3f92b0285f4cb8d136",
+    "flagged_15_removed_rows.csv": "dd7ca7189f88ac1e4ac2405873d003685b4a4b7bd8338f11b1fd072f937ee1bf",
+    "original_heldout_test_direct_pairs.csv": "f8cfa6ea070d9d59a57c1ab7025694c76fcf5aaa1003bc7befa10701b303672c",
+    "original_validation_direct_pairs.csv": "0646223c62a3e775ff5584ae6a7a91126364c12f5c6a9f5312451bec1d201dff",
+    "train_aligned.csv": "187a4569f6c00ad254bbf32b7596f84aad967e319444661fc725e39a7e032d58",
+    "train_direct_pairs.csv": "3462c615c0d4b78a918200426850c86ecee26dc51f142d0f8363c71055399af7",
+    "val_aligned.csv": "5699b7a9f3da26255d2d9cd90b813fb79405534a65923a29ea3e1759f9d6324a",
+    "val_direct_pairs.csv": "854376d02e9bcac547abb30f82d4a3a14102f89ec33d4487ba1aedd6162964b1",
+    "test_aligned.csv": "7047b47b6e06ff6fa2baef9e68b13b2e296bcd242cd001d8018cade825486a28",
+    "test_direct_pairs.csv": "a8700cb8d5b15c5e9016bc19cf1988693b253760e655498c48f8cc75828e09e6",
+    "aligned_70_15_15.csv": "3afe8de8dd19ef906b2fc8341776d4653ab21be0a8754642846978ccac21a7d8"
+  }
+}
